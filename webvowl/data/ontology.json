@@ -1,0 +1,2328 @@
+{
+  "_comment" : "Created with OWL2VOWL (version 0.3.5), http://vowl.visualdataweb.org",
+  "header" : {
+    "languages" : [ "undefined" ],
+    "baseIris" : [ "http://www.w3.org/2000/01/rdf-schema", "http://www.w3.org/2001/XMLSchema", "http://www.example.org/medical-devices" ],
+    "iri" : "http://www.example.org/medical-devices",
+    "labels" : {
+      "undefined" : "European High-Risk Medical Devices Ontology"
+    },
+    "comments" : {
+      "undefined" : "Ontology for modelling high-risk medical devices, manufacturers, risks, incidents and field safety corrective actions in the European regulatory context."
+    },
+    "other" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://dbpedia.org/resource/Medical_device",
+        "type" : "iri"
+      }, {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://dbpedia.org/resource/Medical_device_regulation",
+        "type" : "iri"
+      }, {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://dbpedia.org/resource/European_Union",
+        "type" : "iri"
+      } ]
+    }
+  },
+  "namespace" : [ ],
+  "class" : [ {
+    "id" : "3",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "1",
+    "type" : "owl:Class"
+  }, {
+    "id" : "10",
+    "type" : "owl:Class"
+  }, {
+    "id" : "14",
+    "type" : "owl:Class"
+  }, {
+    "id" : "15",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "16",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "22",
+    "type" : "owl:Class"
+  }, {
+    "id" : "20",
+    "type" : "owl:Class"
+  }, {
+    "id" : "25",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "26",
+    "type" : "owl:Class"
+  }, {
+    "id" : "27",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "9",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "24",
+    "type" : "owl:Class"
+  }, {
+    "id" : "28",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "29",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "30",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "31",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "34",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "5",
+    "type" : "owl:Class"
+  }, {
+    "id" : "47",
+    "type" : "owl:Class"
+  }, {
+    "id" : "52",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "41",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "36",
+    "type" : "owl:Class"
+  }, {
+    "id" : "54",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "55",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "56",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "57",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "59",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "60",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "61",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "62",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "8",
+    "type" : "owl:Class"
+  }, {
+    "id" : "12",
+    "type" : "owl:Class"
+  }, {
+    "id" : "40",
+    "type" : "owl:Class"
+  }, {
+    "id" : "68",
+    "type" : "owl:Class"
+  }, {
+    "id" : "98",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "99",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "6",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "75",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "104",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "44",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "70",
+    "type" : "owl:Class"
+  }, {
+    "id" : "64",
+    "type" : "owl:Class"
+  }, {
+    "id" : "71",
+    "type" : "owl:Class"
+  }, {
+    "id" : "37",
+    "type" : "owl:Class"
+  }, {
+    "id" : "108",
+    "type" : "owl:Class"
+  }, {
+    "id" : "21",
+    "type" : "owl:Class"
+  }, {
+    "id" : "23",
+    "type" : "owl:Class"
+  }, {
+    "id" : "18",
+    "type" : "owl:Class"
+  }, {
+    "id" : "67",
+    "type" : "owl:Class"
+  }, {
+    "id" : "38",
+    "type" : "owl:Class"
+  }, {
+    "id" : "117",
+    "type" : "owl:Class"
+  }, {
+    "id" : "115",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "2",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "125",
+    "type" : "owl:Class"
+  }, {
+    "id" : "46",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "126",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "13",
+    "type" : "owl:Class"
+  }, {
+    "id" : "122",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "51",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "79",
+    "type" : "owl:Class"
+  }, {
+    "id" : "33",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "130",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "129",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "11",
+    "type" : "owl:Class"
+  }, {
+    "id" : "92",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "72",
+    "type" : "owl:Class"
+  }, {
+    "id" : "112",
+    "type" : "owl:Class"
+  }, {
+    "id" : "73",
+    "type" : "owl:Class"
+  }, {
+    "id" : "94",
+    "type" : "owl:Class"
+  } ],
+  "classAttribute" : [ {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "3",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.example.org/medical-devices#Manufacturer",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Manufacturer",
+      "undefined" : "Manufacturer"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.example.org/medical-devices#Manufacturer_MAN001",
+      "baseIri" : "http://www.example.org/medical-devices",
+      "comment" : {
+        "undefined" : "Example manufacturer loaded from fabricantes.csv."
+      },
+      "labels" : {
+        "IRI-based" : "Manufacturer_MAN001",
+        "undefined" : "MedTech Europe S.A."
+      }
+    } ],
+    "comment" : {
+      "undefined" : "An organisation responsible for manufacturing a medical device."
+    },
+    "id" : "1"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#MedicalDevice",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://dbpedia.org/resource/Medical_device",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "MedicalDevice",
+      "undefined" : "Medical Device"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.example.org/medical-devices#Device_DEV001",
+      "baseIri" : "http://www.example.org/medical-devices",
+      "comment" : {
+        "undefined" : "Example high-risk active implantable medical device loaded from dispositivos.csv."
+      },
+      "labels" : {
+        "IRI-based" : "Device_DEV001",
+        "undefined" : "Cardio Active Implant"
+      }
+    } ],
+    "subClasses" : [ "11", "12", "13" ],
+    "comment" : {
+      "undefined" : "A medical device regulated under the European MDR framework."
+    },
+    "id" : "10",
+    "superClasses" : [ "5" ]
+  }, {
+    "iri" : "http://www.example.org/medical-devices#ActionType",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ActionType",
+      "undefined" : "Action Type"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.example.org/medical-devices#RecallActionType",
+      "baseIri" : "http://www.example.org/medical-devices",
+      "comment" : {
+        "undefined" : "Controlled action type for recalls."
+      },
+      "labels" : {
+        "IRI-based" : "RecallActionType",
+        "undefined" : "Recall"
+      }
+    }, {
+      "iri" : "http://www.example.org/medical-devices#SafetyAlertActionType",
+      "baseIri" : "http://www.example.org/medical-devices",
+      "comment" : {
+        "undefined" : "Controlled action type for safety alerts."
+      },
+      "labels" : {
+        "IRI-based" : "SafetyAlertActionType",
+        "undefined" : "Safety Alert"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "A controlled category describing the type of corrective action."
+    },
+    "id" : "14"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "15",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "16",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.example.org/medical-devices#RegulatoryFramework",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://dbpedia.org/resource/Medical_device_regulation",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "RegulatoryFramework",
+      "undefined" : "Regulatory Framework"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.example.org/medical-devices#IVDR",
+      "baseIri" : "http://www.example.org/medical-devices",
+      "comment" : {
+        "undefined" : "In Vitro Diagnostic Medical Devices Regulation EU 2017/746."
+      },
+      "labels" : {
+        "IRI-based" : "IVDR",
+        "undefined" : "IVDR"
+      }
+    }, {
+      "iri" : "http://www.example.org/medical-devices#MDR",
+      "baseIri" : "http://www.example.org/medical-devices",
+      "comment" : {
+        "undefined" : "Medical Device Regulation EU 2017/745."
+      },
+      "labels" : {
+        "IRI-based" : "MDR",
+        "undefined" : "MDR"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "The applicable European regulatory framework, such as MDR or IVDR."
+    },
+    "id" : "22"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#CorrectiveAction",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "CorrectiveAction",
+      "undefined" : "Corrective Action"
+    },
+    "subClasses" : [ "23", "24" ],
+    "comment" : {
+      "undefined" : "A field safety corrective action linked to an incident."
+    },
+    "id" : "20"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "25",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.example.org/medical-devices#DeviceUnderCorrectiveAction",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "DeviceUnderCorrectiveAction",
+      "undefined" : "Device Under Corrective Action"
+    },
+    "comment" : {
+      "undefined" : "A device affected by a field safety corrective action."
+    },
+    "id" : "26",
+    "superClasses" : [ "5" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "27",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "9",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.example.org/medical-devices#Recall",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Recall",
+      "undefined" : "Recall"
+    },
+    "comment" : {
+      "undefined" : "A corrective action involving recall of devices from the market."
+    },
+    "id" : "24",
+    "superClasses" : [ "20" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "28",
+    "label" : {
+      "IRI-based" : "date"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "29",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "30",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "31",
+    "label" : {
+      "IRI-based" : "integer"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "34",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.example.org/medical-devices#Device",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Device",
+      "undefined" : "Device"
+    },
+    "subClasses" : [ "10", "36", "26", "37", "38" ],
+    "comment" : {
+      "undefined" : "A medical device or in vitro diagnostic device registered in the catalogue."
+    },
+    "id" : "5"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#DeviceType",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "DeviceType",
+      "undefined" : "Device Type"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.example.org/medical-devices#ActiveImplantType",
+      "baseIri" : "http://www.example.org/medical-devices",
+      "comment" : {
+        "undefined" : "Controlled device type for active implantable devices."
+      },
+      "labels" : {
+        "IRI-based" : "ActiveImplantType",
+        "undefined" : "Active Implant"
+      }
+    }, {
+      "iri" : "http://www.example.org/medical-devices#ImplantableDeviceType",
+      "baseIri" : "http://www.example.org/medical-devices",
+      "comment" : {
+        "undefined" : "Controlled device type for implantable devices."
+      },
+      "labels" : {
+        "IRI-based" : "ImplantableDeviceType",
+        "undefined" : "Implantable Device"
+      }
+    }, {
+      "iri" : "http://www.example.org/medical-devices#DiagnosticDeviceType",
+      "baseIri" : "http://www.example.org/medical-devices",
+      "comment" : {
+        "undefined" : "Controlled device type for diagnostic devices."
+      },
+      "labels" : {
+        "IRI-based" : "DiagnosticDeviceType",
+        "undefined" : "Diagnostic Device"
+      }
+    }, {
+      "iri" : "http://www.example.org/medical-devices#ReusableSurgicalInstrumentType",
+      "baseIri" : "http://www.example.org/medical-devices",
+      "comment" : {
+        "undefined" : "Controlled device type for reusable surgical instruments."
+      },
+      "labels" : {
+        "IRI-based" : "ReusableSurgicalInstrumentType",
+        "undefined" : "Reusable Surgical Instrument"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "A controlled category describing the type of a device."
+    },
+    "id" : "47"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "52",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "41",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.example.org/medical-devices#InVitroDiagnosticDevice",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "InVitroDiagnosticDevice",
+      "undefined" : "In Vitro Diagnostic Device"
+    },
+    "comment" : {
+      "undefined" : "A diagnostic device regulated under the European IVDR framework."
+    },
+    "id" : "36",
+    "superClasses" : [ "5" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "54",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "55",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "56",
+    "label" : {
+      "IRI-based" : "date"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "57",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "59",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "60",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "61",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "62",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.example.org/medical-devices#Risk",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Risk",
+      "undefined" : "Risk"
+    },
+    "subClasses" : [ "71", "72", "73" ],
+    "comment" : {
+      "undefined" : "An identified risk associated with a device or device type."
+    },
+    "id" : "8"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#ReusableSurgicalInstrument",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ReusableSurgicalInstrument",
+      "undefined" : "Reusable Surgical Instrument"
+    },
+    "comment" : {
+      "undefined" : "A surgical instrument intended to be reused after appropriate reprocessing."
+    },
+    "id" : "12",
+    "superClasses" : [ "10" ]
+  }, {
+    "iri" : "http://www.example.org/medical-devices#Incident",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Incident",
+      "undefined" : "Incident"
+    },
+    "subClasses" : [ "64", "70" ],
+    "comment" : {
+      "undefined" : "A reported incident associated with a medical device."
+    },
+    "id" : "40"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#RiskClass",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "RiskClass",
+      "undefined" : "Risk Class"
+    },
+    "subClasses" : [ "67", "94" ],
+    "comment" : {
+      "undefined" : "A regulatory risk class assigned to a medical device."
+    },
+    "id" : "68"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "98",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "99",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "6",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "75",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "104",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "44",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.example.org/medical-devices#NonSeriousIncident",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "NonSeriousIncident",
+      "undefined" : "Non Serious Incident"
+    },
+    "comment" : {
+      "undefined" : "An incident that does not meet the criteria of a serious incident."
+    },
+    "id" : "70",
+    "superClasses" : [ "40" ]
+  }, {
+    "iri" : "http://www.example.org/medical-devices#SeriousIncident",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SeriousIncident",
+      "undefined" : "Serious Incident"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.example.org/medical-devices#Incident_INC001",
+      "baseIri" : "http://www.example.org/medical-devices",
+      "comment" : {
+        "undefined" : "Example serious incident loaded from incidentes.csv."
+      },
+      "labels" : {
+        "IRI-based" : "Incident_INC001",
+        "undefined" : "Incident INC001"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "An incident with serious consequences for patient or user safety."
+    },
+    "id" : "64",
+    "superClasses" : [ "40" ]
+  }, {
+    "iri" : "http://www.example.org/medical-devices#ClinicalRisk",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ClinicalRisk",
+      "undefined" : "Clinical Risk"
+    },
+    "comment" : {
+      "undefined" : "A risk related to clinical outcome or patient safety."
+    },
+    "id" : "71",
+    "superClasses" : [ "8" ]
+  }, {
+    "iri" : "http://www.example.org/medical-devices#DeviceWithReportedRisk",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "DeviceWithReportedRisk",
+      "undefined" : "Device With Reported Risk"
+    },
+    "comment" : {
+      "undefined" : "A device associated with at least one reported risk through an incident."
+    },
+    "id" : "37",
+    "superClasses" : [ "5" ]
+  }, {
+    "iri" : "http://www.example.org/medical-devices#RiskType",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "RiskType",
+      "undefined" : "Risk Type"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.example.org/medical-devices#MalfunctionRiskType",
+      "baseIri" : "http://www.example.org/medical-devices",
+      "comment" : {
+        "undefined" : "Controlled risk type related to device malfunction."
+      },
+      "labels" : {
+        "IRI-based" : "MalfunctionRiskType",
+        "undefined" : "Malfunction Risk"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "A controlled category describing the type of risk."
+    },
+    "id" : "108"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#Country",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Country",
+      "undefined" : "Country"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.example.org/medical-devices#Spain",
+      "baseIri" : "http://www.example.org/medical-devices",
+      "annotations" : {
+        "seeAlso" : [ {
+          "identifier" : "seeAlso",
+          "language" : "undefined",
+          "value" : "https://dbpedia.org/resource/Spain",
+          "type" : "iri"
+        } ]
+      },
+      "comment" : {
+        "undefined" : "Country Spain."
+      },
+      "labels" : {
+        "IRI-based" : "Spain",
+        "undefined" : "Spain"
+      }
+    }, {
+      "iri" : "http://www.example.org/medical-devices#Germany",
+      "baseIri" : "http://www.example.org/medical-devices",
+      "annotations" : {
+        "seeAlso" : [ {
+          "identifier" : "seeAlso",
+          "language" : "undefined",
+          "value" : "https://dbpedia.org/resource/Germany",
+          "type" : "iri"
+        } ]
+      },
+      "comment" : {
+        "undefined" : "Country Germany."
+      },
+      "labels" : {
+        "IRI-based" : "Germany",
+        "undefined" : "Germany"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "A country related to manufacturers, incidents or corrective actions."
+    },
+    "id" : "21"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#SafetyAlert",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SafetyAlert",
+      "undefined" : "Safety Alert"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.example.org/medical-devices#CorrectiveAction_FSCA001",
+      "baseIri" : "http://www.example.org/medical-devices",
+      "comment" : {
+        "undefined" : "Example field safety corrective action loaded from acciones_correctivas.csv."
+      },
+      "labels" : {
+        "IRI-based" : "CorrectiveAction_FSCA001",
+        "undefined" : "FSCA001"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "A corrective action involving a safety communication or field safety notice."
+    },
+    "id" : "23",
+    "superClasses" : [ "20" ]
+  }, {
+    "iri" : "http://www.example.org/medical-devices#RiskCategory",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "RiskCategory",
+      "undefined" : "Risk Category"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.example.org/medical-devices#BiologicalRiskCategory",
+      "baseIri" : "http://www.example.org/medical-devices",
+      "comment" : {
+        "undefined" : "Controlled risk category related to biological risk."
+      },
+      "labels" : {
+        "IRI-based" : "BiologicalRiskCategory",
+        "undefined" : "Biological Risk"
+      }
+    }, {
+      "iri" : "http://www.example.org/medical-devices#TechnicalRiskCategory",
+      "baseIri" : "http://www.example.org/medical-devices",
+      "comment" : {
+        "undefined" : "Controlled risk category related to technical risk."
+      },
+      "labels" : {
+        "IRI-based" : "TechnicalRiskCategory",
+        "undefined" : "Technical Risk"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "A controlled category describing the category of risk."
+    },
+    "id" : "18"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#IVDRRiskClass",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "IVDRRiskClass",
+      "undefined" : "IVDR Risk Class"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.example.org/medical-devices#ClassA",
+      "baseIri" : "http://www.example.org/medical-devices",
+      "comment" : {
+        "undefined" : "IVDR risk class A."
+      },
+      "labels" : {
+        "IRI-based" : "ClassA",
+        "undefined" : "Class A"
+      }
+    }, {
+      "iri" : "http://www.example.org/medical-devices#ClassC",
+      "baseIri" : "http://www.example.org/medical-devices",
+      "comment" : {
+        "undefined" : "IVDR risk class C."
+      },
+      "labels" : {
+        "IRI-based" : "ClassC",
+        "undefined" : "Class C"
+      }
+    }, {
+      "iri" : "http://www.example.org/medical-devices#ClassB",
+      "baseIri" : "http://www.example.org/medical-devices",
+      "comment" : {
+        "undefined" : "IVDR risk class B."
+      },
+      "labels" : {
+        "IRI-based" : "ClassB",
+        "undefined" : "Class B"
+      }
+    }, {
+      "iri" : "http://www.example.org/medical-devices#ClassD",
+      "baseIri" : "http://www.example.org/medical-devices",
+      "comment" : {
+        "undefined" : "IVDR risk class D."
+      },
+      "labels" : {
+        "IRI-based" : "ClassD",
+        "undefined" : "Class D"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "A risk class defined under the IVDR framework."
+    },
+    "id" : "67",
+    "superClasses" : [ "68" ]
+  }, {
+    "iri" : "http://www.example.org/medical-devices#HighRiskDevice",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "HighRiskDevice",
+      "undefined" : "High Risk Device"
+    },
+    "comment" : {
+      "undefined" : "A device inferred or classified as high risk according to its regulatory risk class."
+    },
+    "id" : "38",
+    "superClasses" : [ "5" ]
+  }, {
+    "iri" : "http://www.example.org/medical-devices#IncidentType",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "IncidentType",
+      "undefined" : "Incident Type"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.example.org/medical-devices#SeriousIncidentType",
+      "baseIri" : "http://www.example.org/medical-devices",
+      "comment" : {
+        "undefined" : "Controlled incident type for serious incidents."
+      },
+      "labels" : {
+        "IRI-based" : "SeriousIncidentType",
+        "undefined" : "Serious Incident"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "A controlled category describing the type of incident."
+    },
+    "id" : "117"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "115",
+    "label" : {
+      "IRI-based" : "date"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "2",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.example.org/medical-devices#EuropeanUnion",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://dbpedia.org/resource/European_Union",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EuropeanUnion",
+      "undefined" : "European Union"
+    },
+    "comment" : {
+      "undefined" : "The European Union as regulatory context for medical devices."
+    },
+    "id" : "125"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "46",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "126",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.example.org/medical-devices#ActiveDevice",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ActiveDevice",
+      "undefined" : "Active Device"
+    },
+    "comment" : {
+      "undefined" : "A medical device that depends on a source of energy other than the human body or gravity."
+    },
+    "id" : "13",
+    "superClasses" : [ "10" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "122",
+    "label" : {
+      "IRI-based" : "date"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "51",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.example.org/medical-devices#ActionStatus",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ActionStatus",
+      "undefined" : "Action Status"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.example.org/medical-devices#OpenStatus",
+      "baseIri" : "http://www.example.org/medical-devices",
+      "comment" : {
+        "undefined" : "Corrective action status open."
+      },
+      "labels" : {
+        "IRI-based" : "OpenStatus",
+        "undefined" : "Open"
+      }
+    }, {
+      "iri" : "http://www.example.org/medical-devices#ClosedStatus",
+      "baseIri" : "http://www.example.org/medical-devices",
+      "comment" : {
+        "undefined" : "Corrective action status closed."
+      },
+      "labels" : {
+        "IRI-based" : "ClosedStatus",
+        "undefined" : "Closed"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "The current status of a corrective action."
+    },
+    "id" : "79"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "33",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "130",
+    "label" : {
+      "IRI-based" : "integer"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "129",
+    "label" : {
+      "IRI-based" : "date"
+    }
+  }, {
+    "iri" : "http://www.example.org/medical-devices#ImplantableDevice",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ImplantableDevice",
+      "undefined" : "Implantable Device"
+    },
+    "comment" : {
+      "undefined" : "A medical device intended to be implanted in the human body."
+    },
+    "id" : "11",
+    "superClasses" : [ "10" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "92",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.example.org/medical-devices#BiologicalRisk",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "BiologicalRisk",
+      "undefined" : "Biological Risk"
+    },
+    "comment" : {
+      "undefined" : "A risk related to biological or biocompatibility issues."
+    },
+    "id" : "72",
+    "superClasses" : [ "8" ]
+  }, {
+    "iri" : "http://www.example.org/medical-devices#CompetentAuthority",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "CompetentAuthority",
+      "undefined" : "Competent Authority"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.example.org/medical-devices#BfArM",
+      "baseIri" : "http://www.example.org/medical-devices",
+      "comment" : {
+        "undefined" : "German federal institute related to drugs and medical devices."
+      },
+      "labels" : {
+        "IRI-based" : "BfArM",
+        "undefined" : "BfArM"
+      }
+    }, {
+      "iri" : "http://www.example.org/medical-devices#AEMPS",
+      "baseIri" : "http://www.example.org/medical-devices",
+      "comment" : {
+        "undefined" : "Spanish competent authority for medicines and medical devices."
+      },
+      "labels" : {
+        "IRI-based" : "AEMPS",
+        "undefined" : "AEMPS"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "A national or European competent authority responsible for medical device regulation."
+    },
+    "id" : "112"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#TechnicalRisk",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "TechnicalRisk",
+      "undefined" : "Technical Risk"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.example.org/medical-devices#Risk_RISK001",
+      "baseIri" : "http://www.example.org/medical-devices",
+      "comment" : {
+        "undefined" : "Example technical risk loaded from riesgos.csv."
+      },
+      "labels" : {
+        "IRI-based" : "Risk_RISK001",
+        "undefined" : "Device malfunction"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "A risk related to technical malfunction or performance failure."
+    },
+    "id" : "73",
+    "superClasses" : [ "8" ]
+  }, {
+    "iri" : "http://www.example.org/medical-devices#MDRRiskClass",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "MDRRiskClass",
+      "undefined" : "MDR Risk Class"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.example.org/medical-devices#ClassIIb",
+      "baseIri" : "http://www.example.org/medical-devices",
+      "comment" : {
+        "undefined" : "MDR risk class IIb."
+      },
+      "labels" : {
+        "IRI-based" : "ClassIIb",
+        "undefined" : "Class IIb"
+      }
+    }, {
+      "iri" : "http://www.example.org/medical-devices#ClassI",
+      "baseIri" : "http://www.example.org/medical-devices",
+      "comment" : {
+        "undefined" : "MDR risk class I."
+      },
+      "labels" : {
+        "IRI-based" : "ClassI",
+        "undefined" : "Class I"
+      }
+    }, {
+      "iri" : "http://www.example.org/medical-devices#ClassIIa",
+      "baseIri" : "http://www.example.org/medical-devices",
+      "comment" : {
+        "undefined" : "MDR risk class IIa."
+      },
+      "labels" : {
+        "IRI-based" : "ClassIIa",
+        "undefined" : "Class IIa"
+      }
+    }, {
+      "iri" : "http://www.example.org/medical-devices#ClassIII",
+      "baseIri" : "http://www.example.org/medical-devices",
+      "comment" : {
+        "undefined" : "MDR risk class III."
+      },
+      "labels" : {
+        "IRI-based" : "ClassIII",
+        "undefined" : "Class III"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "A risk class defined under the MDR framework."
+    },
+    "id" : "94",
+    "superClasses" : [ "68" ]
+  } ],
+  "property" : [ {
+    "id" : "0",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "4",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "7",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "17",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "19",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "32",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "35",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "39",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "42",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "43",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "45",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "48",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "49",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "50",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "53",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "58",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "63",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "65",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "66",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "69",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "74",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "76",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "77",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "78",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "80",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "81",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "82",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "83",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "84",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "85",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "86",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "87",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "88",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "89",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "90",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "91",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "93",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "95",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "96",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "97",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "100",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "101",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "102",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "103",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "105",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "106",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "107",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "109",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "110",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "111",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "113",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "114",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "116",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "118",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "119",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "120",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "121",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "123",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "124",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "127",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "128",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "131",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "132",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "133",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "134",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "135",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "136",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "137",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "138",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "139",
+    "type" : "owl:datatypeProperty"
+  } ],
+  "propertyAttribute" : [ {
+    "iri" : "http://www.example.org/medical-devices#hasContactEmail",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "2",
+    "label" : {
+      "IRI-based" : "hasContactEmail",
+      "undefined" : "has contact email"
+    },
+    "domain" : "1",
+    "comment" : {
+      "undefined" : "Stores the contact email of the manufacturer."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "0"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasUdiDi",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "6",
+    "label" : {
+      "IRI-based" : "hasUdiDi",
+      "undefined" : "has UDI-DI"
+    },
+    "domain" : "5",
+    "comment" : {
+      "undefined" : "Stores the UDI-DI code of the device."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "4"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasRiskDescription",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "9",
+    "label" : {
+      "IRI-based" : "hasRiskDescription",
+      "undefined" : "has risk description"
+    },
+    "domain" : "8",
+    "comment" : {
+      "undefined" : "Stores a textual description of the risk."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "7"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasRiskCategory",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "18",
+    "label" : {
+      "IRI-based" : "hasRiskCategory",
+      "undefined" : "has risk category"
+    },
+    "domain" : "8",
+    "comment" : {
+      "undefined" : "Relates a risk to its category."
+    },
+    "attributes" : [ "object" ],
+    "id" : "17"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#affectsCountry",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "21",
+    "label" : {
+      "IRI-based" : "affectsCountry",
+      "undefined" : "affects country"
+    },
+    "domain" : "20",
+    "comment" : {
+      "undefined" : "Indicates a country affected by a corrective action."
+    },
+    "attributes" : [ "object" ],
+    "id" : "19"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasDeviceName",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "33",
+    "label" : {
+      "IRI-based" : "hasDeviceName",
+      "undefined" : "has device name"
+    },
+    "domain" : "5",
+    "comment" : {
+      "undefined" : "Stores the device name."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "32"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasManufacturerName",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "29",
+    "label" : {
+      "IRI-based" : "hasManufacturerName",
+      "undefined" : "has manufacturer name"
+    },
+    "domain" : "1",
+    "comment" : {
+      "undefined" : "Stores the manufacturer name."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "35"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasIncidentDescription",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "41",
+    "label" : {
+      "IRI-based" : "hasIncidentDescription",
+      "undefined" : "has incident description"
+    },
+    "domain" : "40",
+    "comment" : {
+      "undefined" : "Stores the textual incident description."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "39"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#involvesDevice",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "5",
+    "label" : {
+      "IRI-based" : "involvesDevice",
+      "undefined" : "involves device"
+    },
+    "domain" : "40",
+    "comment" : {
+      "undefined" : "Relates an incident to the device involved in it."
+    },
+    "attributes" : [ "object" ],
+    "id" : "42"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#isActive",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "44",
+    "label" : {
+      "IRI-based" : "isActive",
+      "undefined" : "is active"
+    },
+    "domain" : "5",
+    "comment" : {
+      "undefined" : "Indicates whether the device is active."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "43"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasCorrectiveActionTaken",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "46",
+    "label" : {
+      "IRI-based" : "hasCorrectiveActionTaken",
+      "undefined" : "has corrective action taken"
+    },
+    "domain" : "40",
+    "comment" : {
+      "undefined" : "Indicates whether a corrective action was taken."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "45"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasPatientAge",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "31",
+    "label" : {
+      "IRI-based" : "hasPatientAge",
+      "undefined" : "has patient age"
+    },
+    "domain" : "40",
+    "comment" : {
+      "undefined" : "Stores the age of the affected patient, when available."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "48"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#reportedInCountry",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "21",
+    "label" : {
+      "IRI-based" : "reportedInCountry",
+      "undefined" : "reported in country"
+    },
+    "domain" : "40",
+    "comment" : {
+      "undefined" : "Indicates the country where an incident was reported."
+    },
+    "attributes" : [ "object" ],
+    "id" : "49"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasDeviceId",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "51",
+    "label" : {
+      "IRI-based" : "hasDeviceId",
+      "undefined" : "has device id"
+    },
+    "domain" : "5",
+    "comment" : {
+      "undefined" : "Stores the device identifier from the source CSV."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "50"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#isCorrectiveActionFor",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "40",
+    "label" : {
+      "IRI-based" : "isCorrectiveActionFor",
+      "undefined" : "is corrective action for"
+    },
+    "domain" : "20",
+    "comment" : {
+      "undefined" : "Relates a corrective action to the incident it addresses."
+    },
+    "attributes" : [ "object" ],
+    "id" : "53"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasActionType",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "14",
+    "label" : {
+      "IRI-based" : "hasActionType",
+      "undefined" : "has action type"
+    },
+    "domain" : "20",
+    "comment" : {
+      "undefined" : "Relates a corrective action to its action type."
+    },
+    "attributes" : [ "object" ],
+    "id" : "58"
+  }, {
+    "range" : "40",
+    "domain" : "64",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "63"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasEudamedFscaRef",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "60",
+    "label" : {
+      "IRI-based" : "hasEudamedFscaRef",
+      "undefined" : "has EUDAMED FSCA reference"
+    },
+    "domain" : "20",
+    "comment" : {
+      "undefined" : "Stores the EUDAMED FSCA reference."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "65"
+  }, {
+    "range" : "68",
+    "domain" : "67",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "66"
+  }, {
+    "range" : "40",
+    "domain" : "70",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "69"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasSeverity",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "75",
+    "label" : {
+      "IRI-based" : "hasSeverity",
+      "undefined" : "has severity"
+    },
+    "domain" : "8",
+    "comment" : {
+      "undefined" : "Stores the severity level of the risk."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "74"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasManufacturerId",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "30",
+    "label" : {
+      "IRI-based" : "hasManufacturerId",
+      "undefined" : "has manufacturer id"
+    },
+    "domain" : "1",
+    "comment" : {
+      "undefined" : "Stores the manufacturer identifier from the source CSV."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "76"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasEventDate",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "56",
+    "label" : {
+      "IRI-based" : "hasEventDate",
+      "undefined" : "has event date"
+    },
+    "domain" : "40",
+    "comment" : {
+      "undefined" : "Stores the event date of the incident."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "77"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasActionStatus",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "79",
+    "label" : {
+      "IRI-based" : "hasActionStatus",
+      "undefined" : "has action status"
+    },
+    "domain" : "20",
+    "comment" : {
+      "undefined" : "Relates a corrective action to its current status."
+    },
+    "attributes" : [ "object" ],
+    "id" : "78"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasCountry",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "21",
+    "label" : {
+      "IRI-based" : "hasCountry",
+      "undefined" : "has country"
+    },
+    "domain" : "1",
+    "comment" : {
+      "undefined" : "Relates a manufacturer to its country."
+    },
+    "attributes" : [ "object" ],
+    "id" : "80"
+  }, {
+    "range" : "8",
+    "domain" : "71",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "81"
+  }, {
+    "range" : "5",
+    "domain" : "38",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "82"
+  }, {
+    "range" : "8",
+    "domain" : "73",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "83"
+  }, {
+    "range" : "8",
+    "domain" : "72",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "84"
+  }, {
+    "range" : "5",
+    "domain" : "36",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "85"
+  }, {
+    "range" : "5",
+    "domain" : "10",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "86"
+  }, {
+    "range" : "5",
+    "domain" : "37",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "87"
+  }, {
+    "range" : "5",
+    "domain" : "26",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "88"
+  }, {
+    "range" : "20",
+    "domain" : "24",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "89"
+  }, {
+    "range" : "20",
+    "domain" : "23",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "90"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasAuthorizationNumber",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "92",
+    "label" : {
+      "IRI-based" : "hasAuthorizationNumber",
+      "undefined" : "has authorization number"
+    },
+    "domain" : "1",
+    "comment" : {
+      "undefined" : "Stores the manufacturer authorization number."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "91"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasImdrfCode",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "57",
+    "label" : {
+      "IRI-based" : "hasImdrfCode",
+      "undefined" : "has IMDRF code"
+    },
+    "domain" : "8",
+    "comment" : {
+      "undefined" : "Stores the IMDRF risk code."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "93"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasManufacturer",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "1",
+    "label" : {
+      "IRI-based" : "hasManufacturer",
+      "undefined" : "has manufacturer"
+    },
+    "domain" : "5",
+    "comment" : {
+      "undefined" : "Relates a device to its manufacturer."
+    },
+    "attributes" : [ "object" ],
+    "id" : "95"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasRegulatoryFramework",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "22",
+    "label" : {
+      "IRI-based" : "hasRegulatoryFramework",
+      "undefined" : "has regulatory framework"
+    },
+    "domain" : "5",
+    "comment" : {
+      "undefined" : "Relates a device to its applicable regulatory framework."
+    },
+    "attributes" : [ "object" ],
+    "id" : "96"
+  }, {
+    "range" : "10",
+    "domain" : "13",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "97"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasRiskName",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "15",
+    "label" : {
+      "IRI-based" : "hasRiskName",
+      "undefined" : "has risk name"
+    },
+    "domain" : "8",
+    "comment" : {
+      "undefined" : "Stores the risk name."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "100"
+  }, {
+    "range" : "10",
+    "domain" : "12",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "101"
+  }, {
+    "range" : "10",
+    "domain" : "11",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "102"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#affectsDeviceType",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "47",
+    "label" : {
+      "IRI-based" : "affectsDeviceType",
+      "undefined" : "affects device type"
+    },
+    "domain" : "8",
+    "comment" : {
+      "undefined" : "Indicates the device type affected by a risk."
+    },
+    "attributes" : [ "object" ],
+    "id" : "103"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasReportDate",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "28",
+    "label" : {
+      "IRI-based" : "hasReportDate",
+      "undefined" : "has report date"
+    },
+    "domain" : "40",
+    "comment" : {
+      "undefined" : "Stores the report date of the incident."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "105"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasRiskId",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "16",
+    "label" : {
+      "IRI-based" : "hasRiskId",
+      "undefined" : "has risk id"
+    },
+    "domain" : "8",
+    "comment" : {
+      "undefined" : "Stores the risk identifier from the source CSV."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "106"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasRiskType",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "108",
+    "label" : {
+      "IRI-based" : "hasRiskType",
+      "undefined" : "has risk type"
+    },
+    "domain" : "8",
+    "comment" : {
+      "undefined" : "Relates a risk to its risk type."
+    },
+    "attributes" : [ "object" ],
+    "id" : "107"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasIntendedPurpose",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "54",
+    "label" : {
+      "IRI-based" : "hasIntendedPurpose",
+      "undefined" : "has intended purpose"
+    },
+    "domain" : "5",
+    "comment" : {
+      "undefined" : "Stores the intended purpose of the device."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "109"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasPatientSex",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "27",
+    "label" : {
+      "IRI-based" : "hasPatientSex",
+      "undefined" : "has patient sex"
+    },
+    "domain" : "40",
+    "comment" : {
+      "undefined" : "Stores the sex of the affected patient, when available."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "110"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasCompetentAuthority",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "112",
+    "label" : {
+      "IRI-based" : "hasCompetentAuthority",
+      "undefined" : "has competent authority"
+    },
+    "domain" : "1",
+    "comment" : {
+      "undefined" : "Relates a manufacturer to a competent authority."
+    },
+    "attributes" : [ "object" ],
+    "id" : "111"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasFscaId",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "59",
+    "label" : {
+      "IRI-based" : "hasFscaId",
+      "undefined" : "has FSCA id"
+    },
+    "domain" : "20",
+    "comment" : {
+      "undefined" : "Stores the field safety corrective action identifier."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "113"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasClosureDate",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "115",
+    "label" : {
+      "IRI-based" : "hasClosureDate",
+      "undefined" : "has closure date"
+    },
+    "domain" : "20",
+    "comment" : {
+      "undefined" : "Stores the closure date of the corrective action."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "114"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#isReusable",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "98",
+    "label" : {
+      "IRI-based" : "isReusable",
+      "undefined" : "is reusable"
+    },
+    "domain" : "5",
+    "comment" : {
+      "undefined" : "Indicates whether the device is reusable."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "116"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasAssociatedRisk",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "8",
+    "label" : {
+      "IRI-based" : "hasAssociatedRisk",
+      "undefined" : "has associated risk"
+    },
+    "domain" : "40",
+    "comment" : {
+      "undefined" : "Relates an incident to an associated risk."
+    },
+    "attributes" : [ "object" ],
+    "id" : "118"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasProbability",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "25",
+    "label" : {
+      "IRI-based" : "hasProbability",
+      "undefined" : "has probability"
+    },
+    "domain" : "8",
+    "comment" : {
+      "undefined" : "Stores the probability level of the risk."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "119"
+  }, {
+    "range" : "68",
+    "domain" : "94",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "120"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasDetectionDate",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "122",
+    "label" : {
+      "IRI-based" : "hasDetectionDate",
+      "undefined" : "has detection date"
+    },
+    "domain" : "40",
+    "comment" : {
+      "undefined" : "Stores the detection date of the incident."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "121"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#isIvd",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "99",
+    "label" : {
+      "IRI-based" : "isIvd",
+      "undefined" : "is IVD"
+    },
+    "domain" : "5",
+    "comment" : {
+      "undefined" : "Indicates whether the device is an in vitro diagnostic device."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "123"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasDeviceType",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "47",
+    "label" : {
+      "IRI-based" : "hasDeviceType",
+      "undefined" : "has device type"
+    },
+    "domain" : "5",
+    "comment" : {
+      "undefined" : "Relates a device to its device type."
+    },
+    "attributes" : [ "object" ],
+    "id" : "124"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasIncidentId",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "52",
+    "label" : {
+      "IRI-based" : "hasIncidentId",
+      "undefined" : "has incident id"
+    },
+    "domain" : "40",
+    "comment" : {
+      "undefined" : "Stores the incident identifier from the source CSV."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "127"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasActionDate",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "129",
+    "label" : {
+      "IRI-based" : "hasActionDate",
+      "undefined" : "has action date"
+    },
+    "domain" : "20",
+    "comment" : {
+      "undefined" : "Stores the start date of the corrective action."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "128"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasEudamedIncidentRef",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "62",
+    "label" : {
+      "IRI-based" : "hasEudamedIncidentRef",
+      "undefined" : "has EUDAMED incident reference"
+    },
+    "domain" : "40",
+    "comment" : {
+      "undefined" : "Stores the EUDAMED incident reference."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "131"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasCountriesAffectedText",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "126",
+    "label" : {
+      "IRI-based" : "hasCountriesAffectedText",
+      "undefined" : "has countries affected text"
+    },
+    "domain" : "20",
+    "comment" : {
+      "undefined" : "Stores the countries affected as text when not modelled individually."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "132"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasDevicesAffected",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "130",
+    "label" : {
+      "IRI-based" : "hasDevicesAffected",
+      "undefined" : "has devices affected"
+    },
+    "domain" : "20",
+    "comment" : {
+      "undefined" : "Stores the number of devices affected by the corrective action."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "133"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasOutcome",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "34",
+    "label" : {
+      "IRI-based" : "hasOutcome",
+      "undefined" : "has outcome"
+    },
+    "domain" : "40",
+    "comment" : {
+      "undefined" : "Stores the outcome of the incident."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "134"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasEudamedSrn",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "61",
+    "label" : {
+      "IRI-based" : "hasEudamedSrn",
+      "undefined" : "has EUDAMED SRN"
+    },
+    "domain" : "1",
+    "comment" : {
+      "undefined" : "Stores the EUDAMED single registration number."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "135"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasRiskClass",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "68",
+    "label" : {
+      "IRI-based" : "hasRiskClass",
+      "undefined" : "has risk class"
+    },
+    "domain" : "5",
+    "comment" : {
+      "undefined" : "Relates a device to its regulatory risk class."
+    },
+    "attributes" : [ "object" ],
+    "id" : "136"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#isImplantable",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "104",
+    "label" : {
+      "IRI-based" : "isImplantable",
+      "undefined" : "is implantable"
+    },
+    "domain" : "5",
+    "comment" : {
+      "undefined" : "Indicates whether the device is implantable."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "137"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasScope",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "3",
+    "label" : {
+      "IRI-based" : "hasScope",
+      "undefined" : "has scope"
+    },
+    "domain" : "20",
+    "comment" : {
+      "undefined" : "Stores the scope of the corrective action."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "138"
+  }, {
+    "iri" : "http://www.example.org/medical-devices#hasFscaDescription",
+    "baseIri" : "http://www.example.org/medical-devices",
+    "range" : "55",
+    "label" : {
+      "IRI-based" : "hasFscaDescription",
+      "undefined" : "has FSCA description"
+    },
+    "domain" : "20",
+    "comment" : {
+      "undefined" : "Stores the textual description of the corrective action."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "139"
+  } ]
+}

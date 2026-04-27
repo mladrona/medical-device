@@ -1,0 +1,969 @@
+<http://www.example.org/medical-devices> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<http://www.example.org/medical-devices> <http://www.w3.org/2000/01/rdf-schema#comment> "Ontology for modelling high-risk medical devices, manufacturers, risks, incidents and field safety corrective actions in the European regulatory context." .
+<http://www.example.org/medical-devices> <http://www.w3.org/2000/01/rdf-schema#label> "European High-Risk Medical Devices Ontology" .
+<http://www.example.org/medical-devices> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://dbpedia.org/resource/European_Union> .
+<http://www.example.org/medical-devices> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://dbpedia.org/resource/Medical_device> .
+<http://www.example.org/medical-devices> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://dbpedia.org/resource/Medical_device_regulation> .
+# 
+# 
+# #################################################################
+# #
+# #    Annotation properties
+# #
+# #################################################################
+# 
+# 
+# http://www.w3.org/2003/11/swrl#argument1
+<http://www.w3.org/2003/11/swrl#argument1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://www.w3.org/2003/11/swrl#argument2
+<http://www.w3.org/2003/11/swrl#argument2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://www.w3.org/2003/11/swrl#body
+<http://www.w3.org/2003/11/swrl#body> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://www.w3.org/2003/11/swrl#classPredicate
+<http://www.w3.org/2003/11/swrl#classPredicate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://www.w3.org/2003/11/swrl#head
+<http://www.w3.org/2003/11/swrl#head> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://www.w3.org/2003/11/swrl#propertyPredicate
+<http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Datatypes
+# #
+# #################################################################
+# 
+# 
+# http://www.w3.org/2001/XMLSchema#date
+<http://www.w3.org/2001/XMLSchema#date> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Object Properties
+# #
+# #################################################################
+# 
+# 
+# http://www.example.org/medical-devices#affectsCountry
+<http://www.example.org/medical-devices#affectsCountry> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/medical-devices#affectsCountry> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#CorrectiveAction> .
+<http://www.example.org/medical-devices#affectsCountry> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/medical-devices#Country> .
+<http://www.example.org/medical-devices#affectsCountry> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates a country affected by a corrective action." .
+<http://www.example.org/medical-devices#affectsCountry> <http://www.w3.org/2000/01/rdf-schema#label> "affects country" .
+# 
+# http://www.example.org/medical-devices#affectsDeviceType
+<http://www.example.org/medical-devices#affectsDeviceType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/medical-devices#affectsDeviceType> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Risk> .
+<http://www.example.org/medical-devices#affectsDeviceType> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/medical-devices#DeviceType> .
+<http://www.example.org/medical-devices#affectsDeviceType> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates the device type affected by a risk." .
+<http://www.example.org/medical-devices#affectsDeviceType> <http://www.w3.org/2000/01/rdf-schema#label> "affects device type" .
+# 
+# http://www.example.org/medical-devices#hasActionStatus
+<http://www.example.org/medical-devices#hasActionStatus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/medical-devices#hasActionStatus> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#CorrectiveAction> .
+<http://www.example.org/medical-devices#hasActionStatus> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/medical-devices#ActionStatus> .
+<http://www.example.org/medical-devices#hasActionStatus> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a corrective action to its current status." .
+<http://www.example.org/medical-devices#hasActionStatus> <http://www.w3.org/2000/01/rdf-schema#label> "has action status" .
+# 
+# http://www.example.org/medical-devices#hasActionType
+<http://www.example.org/medical-devices#hasActionType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/medical-devices#hasActionType> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#CorrectiveAction> .
+<http://www.example.org/medical-devices#hasActionType> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/medical-devices#ActionType> .
+<http://www.example.org/medical-devices#hasActionType> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a corrective action to its action type." .
+<http://www.example.org/medical-devices#hasActionType> <http://www.w3.org/2000/01/rdf-schema#label> "has action type" .
+# 
+# http://www.example.org/medical-devices#hasAssociatedRisk
+<http://www.example.org/medical-devices#hasAssociatedRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/medical-devices#hasAssociatedRisk> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Incident> .
+<http://www.example.org/medical-devices#hasAssociatedRisk> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/medical-devices#Risk> .
+<http://www.example.org/medical-devices#hasAssociatedRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates an incident to an associated risk." .
+<http://www.example.org/medical-devices#hasAssociatedRisk> <http://www.w3.org/2000/01/rdf-schema#label> "has associated risk" .
+# 
+# http://www.example.org/medical-devices#hasCompetentAuthority
+<http://www.example.org/medical-devices#hasCompetentAuthority> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/medical-devices#hasCompetentAuthority> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Manufacturer> .
+<http://www.example.org/medical-devices#hasCompetentAuthority> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/medical-devices#CompetentAuthority> .
+<http://www.example.org/medical-devices#hasCompetentAuthority> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a manufacturer to a competent authority." .
+<http://www.example.org/medical-devices#hasCompetentAuthority> <http://www.w3.org/2000/01/rdf-schema#label> "has competent authority" .
+# 
+# http://www.example.org/medical-devices#hasCountry
+<http://www.example.org/medical-devices#hasCountry> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/medical-devices#hasCountry> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Manufacturer> .
+<http://www.example.org/medical-devices#hasCountry> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/medical-devices#Country> .
+<http://www.example.org/medical-devices#hasCountry> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a manufacturer to its country." .
+<http://www.example.org/medical-devices#hasCountry> <http://www.w3.org/2000/01/rdf-schema#label> "has country" .
+# 
+# http://www.example.org/medical-devices#hasDeviceType
+<http://www.example.org/medical-devices#hasDeviceType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/medical-devices#hasDeviceType> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Device> .
+<http://www.example.org/medical-devices#hasDeviceType> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/medical-devices#DeviceType> .
+<http://www.example.org/medical-devices#hasDeviceType> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a device to its device type." .
+<http://www.example.org/medical-devices#hasDeviceType> <http://www.w3.org/2000/01/rdf-schema#label> "has device type" .
+# 
+# http://www.example.org/medical-devices#hasManufacturer
+<http://www.example.org/medical-devices#hasManufacturer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/medical-devices#hasManufacturer> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Device> .
+<http://www.example.org/medical-devices#hasManufacturer> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/medical-devices#Manufacturer> .
+<http://www.example.org/medical-devices#hasManufacturer> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a device to its manufacturer." .
+<http://www.example.org/medical-devices#hasManufacturer> <http://www.w3.org/2000/01/rdf-schema#label> "has manufacturer" .
+# 
+# http://www.example.org/medical-devices#hasRegulatoryFramework
+<http://www.example.org/medical-devices#hasRegulatoryFramework> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/medical-devices#hasRegulatoryFramework> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Device> .
+<http://www.example.org/medical-devices#hasRegulatoryFramework> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/medical-devices#RegulatoryFramework> .
+<http://www.example.org/medical-devices#hasRegulatoryFramework> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a device to its applicable regulatory framework." .
+<http://www.example.org/medical-devices#hasRegulatoryFramework> <http://www.w3.org/2000/01/rdf-schema#label> "has regulatory framework" .
+# 
+# http://www.example.org/medical-devices#hasRiskCategory
+<http://www.example.org/medical-devices#hasRiskCategory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/medical-devices#hasRiskCategory> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Risk> .
+<http://www.example.org/medical-devices#hasRiskCategory> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/medical-devices#RiskCategory> .
+<http://www.example.org/medical-devices#hasRiskCategory> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a risk to its category." .
+<http://www.example.org/medical-devices#hasRiskCategory> <http://www.w3.org/2000/01/rdf-schema#label> "has risk category" .
+# 
+# http://www.example.org/medical-devices#hasRiskClass
+<http://www.example.org/medical-devices#hasRiskClass> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/medical-devices#hasRiskClass> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Device> .
+<http://www.example.org/medical-devices#hasRiskClass> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/medical-devices#RiskClass> .
+<http://www.example.org/medical-devices#hasRiskClass> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a device to its regulatory risk class." .
+<http://www.example.org/medical-devices#hasRiskClass> <http://www.w3.org/2000/01/rdf-schema#label> "has risk class" .
+# 
+# http://www.example.org/medical-devices#hasRiskType
+<http://www.example.org/medical-devices#hasRiskType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/medical-devices#hasRiskType> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Risk> .
+<http://www.example.org/medical-devices#hasRiskType> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/medical-devices#RiskType> .
+<http://www.example.org/medical-devices#hasRiskType> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a risk to its risk type." .
+<http://www.example.org/medical-devices#hasRiskType> <http://www.w3.org/2000/01/rdf-schema#label> "has risk type" .
+# 
+# http://www.example.org/medical-devices#involvesDevice
+<http://www.example.org/medical-devices#involvesDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/medical-devices#involvesDevice> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Incident> .
+<http://www.example.org/medical-devices#involvesDevice> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/medical-devices#Device> .
+<http://www.example.org/medical-devices#involvesDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates an incident to the device involved in it." .
+<http://www.example.org/medical-devices#involvesDevice> <http://www.w3.org/2000/01/rdf-schema#label> "involves device" .
+# 
+# http://www.example.org/medical-devices#isCorrectiveActionFor
+<http://www.example.org/medical-devices#isCorrectiveActionFor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/medical-devices#isCorrectiveActionFor> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#CorrectiveAction> .
+<http://www.example.org/medical-devices#isCorrectiveActionFor> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/medical-devices#Incident> .
+<http://www.example.org/medical-devices#isCorrectiveActionFor> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a corrective action to the incident it addresses." .
+<http://www.example.org/medical-devices#isCorrectiveActionFor> <http://www.w3.org/2000/01/rdf-schema#label> "is corrective action for" .
+# 
+# http://www.example.org/medical-devices#reportedInCountry
+<http://www.example.org/medical-devices#reportedInCountry> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/medical-devices#reportedInCountry> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Incident> .
+<http://www.example.org/medical-devices#reportedInCountry> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/medical-devices#Country> .
+<http://www.example.org/medical-devices#reportedInCountry> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates the country where an incident was reported." .
+<http://www.example.org/medical-devices#reportedInCountry> <http://www.w3.org/2000/01/rdf-schema#label> "reported in country" .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Data properties
+# #
+# #################################################################
+# 
+# 
+# http://www.example.org/medical-devices#hasActionDate
+<http://www.example.org/medical-devices#hasActionDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#hasActionDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#CorrectiveAction> .
+<http://www.example.org/medical-devices#hasActionDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<http://www.example.org/medical-devices#hasActionDate> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the start date of the corrective action." .
+<http://www.example.org/medical-devices#hasActionDate> <http://www.w3.org/2000/01/rdf-schema#label> "has action date" .
+# 
+# http://www.example.org/medical-devices#hasAuthorizationNumber
+<http://www.example.org/medical-devices#hasAuthorizationNumber> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#hasAuthorizationNumber> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Manufacturer> .
+<http://www.example.org/medical-devices#hasAuthorizationNumber> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/medical-devices#hasAuthorizationNumber> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the manufacturer authorization number." .
+<http://www.example.org/medical-devices#hasAuthorizationNumber> <http://www.w3.org/2000/01/rdf-schema#label> "has authorization number" .
+# 
+# http://www.example.org/medical-devices#hasClosureDate
+<http://www.example.org/medical-devices#hasClosureDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#hasClosureDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#CorrectiveAction> .
+<http://www.example.org/medical-devices#hasClosureDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<http://www.example.org/medical-devices#hasClosureDate> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the closure date of the corrective action." .
+<http://www.example.org/medical-devices#hasClosureDate> <http://www.w3.org/2000/01/rdf-schema#label> "has closure date" .
+# 
+# http://www.example.org/medical-devices#hasContactEmail
+<http://www.example.org/medical-devices#hasContactEmail> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#hasContactEmail> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Manufacturer> .
+<http://www.example.org/medical-devices#hasContactEmail> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/medical-devices#hasContactEmail> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the contact email of the manufacturer." .
+<http://www.example.org/medical-devices#hasContactEmail> <http://www.w3.org/2000/01/rdf-schema#label> "has contact email" .
+# 
+# http://www.example.org/medical-devices#hasCorrectiveActionTaken
+<http://www.example.org/medical-devices#hasCorrectiveActionTaken> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#hasCorrectiveActionTaken> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Incident> .
+<http://www.example.org/medical-devices#hasCorrectiveActionTaken> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.example.org/medical-devices#hasCorrectiveActionTaken> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates whether a corrective action was taken." .
+<http://www.example.org/medical-devices#hasCorrectiveActionTaken> <http://www.w3.org/2000/01/rdf-schema#label> "has corrective action taken" .
+# 
+# http://www.example.org/medical-devices#hasCountriesAffectedText
+<http://www.example.org/medical-devices#hasCountriesAffectedText> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#hasCountriesAffectedText> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#CorrectiveAction> .
+<http://www.example.org/medical-devices#hasCountriesAffectedText> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/medical-devices#hasCountriesAffectedText> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the countries affected as text when not modelled individually." .
+<http://www.example.org/medical-devices#hasCountriesAffectedText> <http://www.w3.org/2000/01/rdf-schema#label> "has countries affected text" .
+# 
+# http://www.example.org/medical-devices#hasDetectionDate
+<http://www.example.org/medical-devices#hasDetectionDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#hasDetectionDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Incident> .
+<http://www.example.org/medical-devices#hasDetectionDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<http://www.example.org/medical-devices#hasDetectionDate> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the detection date of the incident." .
+<http://www.example.org/medical-devices#hasDetectionDate> <http://www.w3.org/2000/01/rdf-schema#label> "has detection date" .
+# 
+# http://www.example.org/medical-devices#hasDeviceId
+<http://www.example.org/medical-devices#hasDeviceId> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#hasDeviceId> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Device> .
+<http://www.example.org/medical-devices#hasDeviceId> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/medical-devices#hasDeviceId> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the device identifier from the source CSV." .
+<http://www.example.org/medical-devices#hasDeviceId> <http://www.w3.org/2000/01/rdf-schema#label> "has device id" .
+# 
+# http://www.example.org/medical-devices#hasDeviceName
+<http://www.example.org/medical-devices#hasDeviceName> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#hasDeviceName> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Device> .
+<http://www.example.org/medical-devices#hasDeviceName> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/medical-devices#hasDeviceName> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the device name." .
+<http://www.example.org/medical-devices#hasDeviceName> <http://www.w3.org/2000/01/rdf-schema#label> "has device name" .
+# 
+# http://www.example.org/medical-devices#hasDevicesAffected
+<http://www.example.org/medical-devices#hasDevicesAffected> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#hasDevicesAffected> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#CorrectiveAction> .
+<http://www.example.org/medical-devices#hasDevicesAffected> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.example.org/medical-devices#hasDevicesAffected> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the number of devices affected by the corrective action." .
+<http://www.example.org/medical-devices#hasDevicesAffected> <http://www.w3.org/2000/01/rdf-schema#label> "has devices affected" .
+# 
+# http://www.example.org/medical-devices#hasEudamedFscaRef
+<http://www.example.org/medical-devices#hasEudamedFscaRef> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#hasEudamedFscaRef> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#CorrectiveAction> .
+<http://www.example.org/medical-devices#hasEudamedFscaRef> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/medical-devices#hasEudamedFscaRef> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the EUDAMED FSCA reference." .
+<http://www.example.org/medical-devices#hasEudamedFscaRef> <http://www.w3.org/2000/01/rdf-schema#label> "has EUDAMED FSCA reference" .
+# 
+# http://www.example.org/medical-devices#hasEudamedIncidentRef
+<http://www.example.org/medical-devices#hasEudamedIncidentRef> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#hasEudamedIncidentRef> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Incident> .
+<http://www.example.org/medical-devices#hasEudamedIncidentRef> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/medical-devices#hasEudamedIncidentRef> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the EUDAMED incident reference." .
+<http://www.example.org/medical-devices#hasEudamedIncidentRef> <http://www.w3.org/2000/01/rdf-schema#label> "has EUDAMED incident reference" .
+# 
+# http://www.example.org/medical-devices#hasEudamedSrn
+<http://www.example.org/medical-devices#hasEudamedSrn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#hasEudamedSrn> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Manufacturer> .
+<http://www.example.org/medical-devices#hasEudamedSrn> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/medical-devices#hasEudamedSrn> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the EUDAMED single registration number." .
+<http://www.example.org/medical-devices#hasEudamedSrn> <http://www.w3.org/2000/01/rdf-schema#label> "has EUDAMED SRN" .
+# 
+# http://www.example.org/medical-devices#hasEventDate
+<http://www.example.org/medical-devices#hasEventDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#hasEventDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Incident> .
+<http://www.example.org/medical-devices#hasEventDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<http://www.example.org/medical-devices#hasEventDate> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the event date of the incident." .
+<http://www.example.org/medical-devices#hasEventDate> <http://www.w3.org/2000/01/rdf-schema#label> "has event date" .
+# 
+# http://www.example.org/medical-devices#hasFscaDescription
+<http://www.example.org/medical-devices#hasFscaDescription> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#hasFscaDescription> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#CorrectiveAction> .
+<http://www.example.org/medical-devices#hasFscaDescription> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/medical-devices#hasFscaDescription> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the textual description of the corrective action." .
+<http://www.example.org/medical-devices#hasFscaDescription> <http://www.w3.org/2000/01/rdf-schema#label> "has FSCA description" .
+# 
+# http://www.example.org/medical-devices#hasFscaId
+<http://www.example.org/medical-devices#hasFscaId> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#hasFscaId> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#CorrectiveAction> .
+<http://www.example.org/medical-devices#hasFscaId> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/medical-devices#hasFscaId> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the field safety corrective action identifier." .
+<http://www.example.org/medical-devices#hasFscaId> <http://www.w3.org/2000/01/rdf-schema#label> "has FSCA id" .
+# 
+# http://www.example.org/medical-devices#hasImdrfCode
+<http://www.example.org/medical-devices#hasImdrfCode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#hasImdrfCode> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Risk> .
+<http://www.example.org/medical-devices#hasImdrfCode> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/medical-devices#hasImdrfCode> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the IMDRF risk code." .
+<http://www.example.org/medical-devices#hasImdrfCode> <http://www.w3.org/2000/01/rdf-schema#label> "has IMDRF code" .
+# 
+# http://www.example.org/medical-devices#hasIncidentDescription
+<http://www.example.org/medical-devices#hasIncidentDescription> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#hasIncidentDescription> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Incident> .
+<http://www.example.org/medical-devices#hasIncidentDescription> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/medical-devices#hasIncidentDescription> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the textual incident description." .
+<http://www.example.org/medical-devices#hasIncidentDescription> <http://www.w3.org/2000/01/rdf-schema#label> "has incident description" .
+# 
+# http://www.example.org/medical-devices#hasIncidentId
+<http://www.example.org/medical-devices#hasIncidentId> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#hasIncidentId> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Incident> .
+<http://www.example.org/medical-devices#hasIncidentId> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/medical-devices#hasIncidentId> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the incident identifier from the source CSV." .
+<http://www.example.org/medical-devices#hasIncidentId> <http://www.w3.org/2000/01/rdf-schema#label> "has incident id" .
+# 
+# http://www.example.org/medical-devices#hasIntendedPurpose
+<http://www.example.org/medical-devices#hasIntendedPurpose> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#hasIntendedPurpose> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Device> .
+<http://www.example.org/medical-devices#hasIntendedPurpose> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/medical-devices#hasIntendedPurpose> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the intended purpose of the device." .
+<http://www.example.org/medical-devices#hasIntendedPurpose> <http://www.w3.org/2000/01/rdf-schema#label> "has intended purpose" .
+# 
+# http://www.example.org/medical-devices#hasManufacturerId
+<http://www.example.org/medical-devices#hasManufacturerId> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#hasManufacturerId> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Manufacturer> .
+<http://www.example.org/medical-devices#hasManufacturerId> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/medical-devices#hasManufacturerId> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the manufacturer identifier from the source CSV." .
+<http://www.example.org/medical-devices#hasManufacturerId> <http://www.w3.org/2000/01/rdf-schema#label> "has manufacturer id" .
+# 
+# http://www.example.org/medical-devices#hasManufacturerName
+<http://www.example.org/medical-devices#hasManufacturerName> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#hasManufacturerName> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Manufacturer> .
+<http://www.example.org/medical-devices#hasManufacturerName> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/medical-devices#hasManufacturerName> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the manufacturer name." .
+<http://www.example.org/medical-devices#hasManufacturerName> <http://www.w3.org/2000/01/rdf-schema#label> "has manufacturer name" .
+# 
+# http://www.example.org/medical-devices#hasOutcome
+<http://www.example.org/medical-devices#hasOutcome> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#hasOutcome> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Incident> .
+<http://www.example.org/medical-devices#hasOutcome> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/medical-devices#hasOutcome> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the outcome of the incident." .
+<http://www.example.org/medical-devices#hasOutcome> <http://www.w3.org/2000/01/rdf-schema#label> "has outcome" .
+# 
+# http://www.example.org/medical-devices#hasPatientAge
+<http://www.example.org/medical-devices#hasPatientAge> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#hasPatientAge> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Incident> .
+<http://www.example.org/medical-devices#hasPatientAge> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.example.org/medical-devices#hasPatientAge> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the age of the affected patient, when available." .
+<http://www.example.org/medical-devices#hasPatientAge> <http://www.w3.org/2000/01/rdf-schema#label> "has patient age" .
+# 
+# http://www.example.org/medical-devices#hasPatientSex
+<http://www.example.org/medical-devices#hasPatientSex> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#hasPatientSex> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Incident> .
+<http://www.example.org/medical-devices#hasPatientSex> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/medical-devices#hasPatientSex> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the sex of the affected patient, when available." .
+<http://www.example.org/medical-devices#hasPatientSex> <http://www.w3.org/2000/01/rdf-schema#label> "has patient sex" .
+# 
+# http://www.example.org/medical-devices#hasProbability
+<http://www.example.org/medical-devices#hasProbability> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#hasProbability> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Risk> .
+<http://www.example.org/medical-devices#hasProbability> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/medical-devices#hasProbability> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the probability level of the risk." .
+<http://www.example.org/medical-devices#hasProbability> <http://www.w3.org/2000/01/rdf-schema#label> "has probability" .
+# 
+# http://www.example.org/medical-devices#hasReportDate
+<http://www.example.org/medical-devices#hasReportDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#hasReportDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Incident> .
+<http://www.example.org/medical-devices#hasReportDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<http://www.example.org/medical-devices#hasReportDate> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the report date of the incident." .
+<http://www.example.org/medical-devices#hasReportDate> <http://www.w3.org/2000/01/rdf-schema#label> "has report date" .
+# 
+# http://www.example.org/medical-devices#hasRiskDescription
+<http://www.example.org/medical-devices#hasRiskDescription> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#hasRiskDescription> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Risk> .
+<http://www.example.org/medical-devices#hasRiskDescription> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/medical-devices#hasRiskDescription> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores a textual description of the risk." .
+<http://www.example.org/medical-devices#hasRiskDescription> <http://www.w3.org/2000/01/rdf-schema#label> "has risk description" .
+# 
+# http://www.example.org/medical-devices#hasRiskId
+<http://www.example.org/medical-devices#hasRiskId> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#hasRiskId> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Risk> .
+<http://www.example.org/medical-devices#hasRiskId> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/medical-devices#hasRiskId> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the risk identifier from the source CSV." .
+<http://www.example.org/medical-devices#hasRiskId> <http://www.w3.org/2000/01/rdf-schema#label> "has risk id" .
+# 
+# http://www.example.org/medical-devices#hasRiskName
+<http://www.example.org/medical-devices#hasRiskName> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#hasRiskName> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Risk> .
+<http://www.example.org/medical-devices#hasRiskName> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/medical-devices#hasRiskName> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the risk name." .
+<http://www.example.org/medical-devices#hasRiskName> <http://www.w3.org/2000/01/rdf-schema#label> "has risk name" .
+# 
+# http://www.example.org/medical-devices#hasScope
+<http://www.example.org/medical-devices#hasScope> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#hasScope> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#CorrectiveAction> .
+<http://www.example.org/medical-devices#hasScope> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/medical-devices#hasScope> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the scope of the corrective action." .
+<http://www.example.org/medical-devices#hasScope> <http://www.w3.org/2000/01/rdf-schema#label> "has scope" .
+# 
+# http://www.example.org/medical-devices#hasSeverity
+<http://www.example.org/medical-devices#hasSeverity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#hasSeverity> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Risk> .
+<http://www.example.org/medical-devices#hasSeverity> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/medical-devices#hasSeverity> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the severity level of the risk." .
+<http://www.example.org/medical-devices#hasSeverity> <http://www.w3.org/2000/01/rdf-schema#label> "has severity" .
+# 
+# http://www.example.org/medical-devices#hasUdiDi
+<http://www.example.org/medical-devices#hasUdiDi> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#hasUdiDi> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Device> .
+<http://www.example.org/medical-devices#hasUdiDi> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/medical-devices#hasUdiDi> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the UDI-DI code of the device." .
+<http://www.example.org/medical-devices#hasUdiDi> <http://www.w3.org/2000/01/rdf-schema#label> "has UDI-DI" .
+# 
+# http://www.example.org/medical-devices#isActive
+<http://www.example.org/medical-devices#isActive> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#isActive> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Device> .
+<http://www.example.org/medical-devices#isActive> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.example.org/medical-devices#isActive> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates whether the device is active." .
+<http://www.example.org/medical-devices#isActive> <http://www.w3.org/2000/01/rdf-schema#label> "is active" .
+# 
+# http://www.example.org/medical-devices#isImplantable
+<http://www.example.org/medical-devices#isImplantable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#isImplantable> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Device> .
+<http://www.example.org/medical-devices#isImplantable> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.example.org/medical-devices#isImplantable> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates whether the device is implantable." .
+<http://www.example.org/medical-devices#isImplantable> <http://www.w3.org/2000/01/rdf-schema#label> "is implantable" .
+# 
+# http://www.example.org/medical-devices#isIvd
+<http://www.example.org/medical-devices#isIvd> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#isIvd> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Device> .
+<http://www.example.org/medical-devices#isIvd> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.example.org/medical-devices#isIvd> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates whether the device is an in vitro diagnostic device." .
+<http://www.example.org/medical-devices#isIvd> <http://www.w3.org/2000/01/rdf-schema#label> "is IVD" .
+# 
+# http://www.example.org/medical-devices#isReusable
+<http://www.example.org/medical-devices#isReusable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/medical-devices#isReusable> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/medical-devices#Device> .
+<http://www.example.org/medical-devices#isReusable> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.example.org/medical-devices#isReusable> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates whether the device is reusable." .
+<http://www.example.org/medical-devices#isReusable> <http://www.w3.org/2000/01/rdf-schema#label> "is reusable" .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Classes
+# #
+# #################################################################
+# 
+# 
+# http://www.example.org/medical-devices#ActionStatus
+<http://www.example.org/medical-devices#ActionStatus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/medical-devices#ActionStatus> <http://www.w3.org/2000/01/rdf-schema#comment> "The current status of a corrective action." .
+<http://www.example.org/medical-devices#ActionStatus> <http://www.w3.org/2000/01/rdf-schema#label> "Action Status" .
+# 
+# http://www.example.org/medical-devices#ActionType
+<http://www.example.org/medical-devices#ActionType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/medical-devices#ActionType> <http://www.w3.org/2000/01/rdf-schema#comment> "A controlled category describing the type of corrective action." .
+<http://www.example.org/medical-devices#ActionType> <http://www.w3.org/2000/01/rdf-schema#label> "Action Type" .
+# 
+# http://www.example.org/medical-devices#ActiveDevice
+<http://www.example.org/medical-devices#ActiveDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/medical-devices#ActiveDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/medical-devices#MedicalDevice> .
+<http://www.example.org/medical-devices#ActiveDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "A medical device that depends on a source of energy other than the human body or gravity." .
+<http://www.example.org/medical-devices#ActiveDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Active Device" .
+# 
+# http://www.example.org/medical-devices#BiologicalRisk
+<http://www.example.org/medical-devices#BiologicalRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/medical-devices#BiologicalRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/medical-devices#Risk> .
+<http://www.example.org/medical-devices#BiologicalRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "A risk related to biological or biocompatibility issues." .
+<http://www.example.org/medical-devices#BiologicalRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Biological Risk" .
+# 
+# http://www.example.org/medical-devices#ClinicalRisk
+<http://www.example.org/medical-devices#ClinicalRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/medical-devices#ClinicalRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/medical-devices#Risk> .
+<http://www.example.org/medical-devices#ClinicalRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "A risk related to clinical outcome or patient safety." .
+<http://www.example.org/medical-devices#ClinicalRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Clinical Risk" .
+# 
+# http://www.example.org/medical-devices#CompetentAuthority
+<http://www.example.org/medical-devices#CompetentAuthority> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/medical-devices#CompetentAuthority> <http://www.w3.org/2000/01/rdf-schema#comment> "A national or European competent authority responsible for medical device regulation." .
+<http://www.example.org/medical-devices#CompetentAuthority> <http://www.w3.org/2000/01/rdf-schema#label> "Competent Authority" .
+# 
+# http://www.example.org/medical-devices#CorrectiveAction
+<http://www.example.org/medical-devices#CorrectiveAction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/medical-devices#CorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid1 .
+_:genid1 <http://www.w3.org/2002/07/owl#onClass> <http://www.example.org/medical-devices#Incident> .
+_:genid1 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid1 <http://www.w3.org/2002/07/owl#onProperty> <http://www.example.org/medical-devices#isCorrectiveActionFor> .
+_:genid1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.example.org/medical-devices#CorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#comment> "A field safety corrective action linked to an incident." .
+<http://www.example.org/medical-devices#CorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#label> "Corrective Action" .
+# 
+# http://www.example.org/medical-devices#Country
+<http://www.example.org/medical-devices#Country> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/medical-devices#Country> <http://www.w3.org/2000/01/rdf-schema#comment> "A country related to manufacturers, incidents or corrective actions." .
+<http://www.example.org/medical-devices#Country> <http://www.w3.org/2000/01/rdf-schema#label> "Country" .
+# 
+# http://www.example.org/medical-devices#Device
+<http://www.example.org/medical-devices#Device> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/medical-devices#Device> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2 .
+_:genid2 <http://www.w3.org/2002/07/owl#onClass> <http://www.example.org/medical-devices#Manufacturer> .
+_:genid2 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid2 <http://www.w3.org/2002/07/owl#onProperty> <http://www.example.org/medical-devices#hasManufacturer> .
+_:genid2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.example.org/medical-devices#Device> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid3 .
+_:genid3 <http://www.w3.org/2002/07/owl#onClass> <http://www.example.org/medical-devices#RiskClass> .
+_:genid3 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid3 <http://www.w3.org/2002/07/owl#onProperty> <http://www.example.org/medical-devices#hasRiskClass> .
+_:genid3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.example.org/medical-devices#Device> <http://www.w3.org/2000/01/rdf-schema#comment> "A medical device or in vitro diagnostic device registered in the catalogue." .
+<http://www.example.org/medical-devices#Device> <http://www.w3.org/2000/01/rdf-schema#label> "Device" .
+# 
+# http://www.example.org/medical-devices#DeviceType
+<http://www.example.org/medical-devices#DeviceType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/medical-devices#DeviceType> <http://www.w3.org/2000/01/rdf-schema#comment> "A controlled category describing the type of a device." .
+<http://www.example.org/medical-devices#DeviceType> <http://www.w3.org/2000/01/rdf-schema#label> "Device Type" .
+# 
+# http://www.example.org/medical-devices#DeviceUnderCorrectiveAction
+<http://www.example.org/medical-devices#DeviceUnderCorrectiveAction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/medical-devices#DeviceUnderCorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/medical-devices#Device> .
+<http://www.example.org/medical-devices#DeviceUnderCorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#comment> "A device affected by a field safety corrective action." .
+<http://www.example.org/medical-devices#DeviceUnderCorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#label> "Device Under Corrective Action" .
+# 
+# http://www.example.org/medical-devices#DeviceWithReportedRisk
+<http://www.example.org/medical-devices#DeviceWithReportedRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/medical-devices#DeviceWithReportedRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/medical-devices#Device> .
+<http://www.example.org/medical-devices#DeviceWithReportedRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "A device associated with at least one reported risk through an incident." .
+<http://www.example.org/medical-devices#DeviceWithReportedRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Device With Reported Risk" .
+# 
+# http://www.example.org/medical-devices#EuropeanUnion
+<http://www.example.org/medical-devices#EuropeanUnion> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/medical-devices#EuropeanUnion> <http://www.w3.org/2000/01/rdf-schema#comment> "The European Union as regulatory context for medical devices." .
+<http://www.example.org/medical-devices#EuropeanUnion> <http://www.w3.org/2000/01/rdf-schema#label> "European Union" .
+<http://www.example.org/medical-devices#EuropeanUnion> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://dbpedia.org/resource/European_Union> .
+# 
+# http://www.example.org/medical-devices#HighRiskDevice
+<http://www.example.org/medical-devices#HighRiskDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/medical-devices#HighRiskDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/medical-devices#Device> .
+<http://www.example.org/medical-devices#HighRiskDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "A device inferred or classified as high risk according to its regulatory risk class." .
+<http://www.example.org/medical-devices#HighRiskDevice> <http://www.w3.org/2000/01/rdf-schema#label> "High Risk Device" .
+# 
+# http://www.example.org/medical-devices#IVDRRiskClass
+<http://www.example.org/medical-devices#IVDRRiskClass> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/medical-devices#IVDRRiskClass> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/medical-devices#RiskClass> .
+<http://www.example.org/medical-devices#IVDRRiskClass> <http://www.w3.org/2000/01/rdf-schema#comment> "A risk class defined under the IVDR framework." .
+<http://www.example.org/medical-devices#IVDRRiskClass> <http://www.w3.org/2000/01/rdf-schema#label> "IVDR Risk Class" .
+# 
+# http://www.example.org/medical-devices#ImplantableDevice
+<http://www.example.org/medical-devices#ImplantableDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/medical-devices#ImplantableDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/medical-devices#MedicalDevice> .
+<http://www.example.org/medical-devices#ImplantableDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "A medical device intended to be implanted in the human body." .
+<http://www.example.org/medical-devices#ImplantableDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Implantable Device" .
+# 
+# http://www.example.org/medical-devices#InVitroDiagnosticDevice
+<http://www.example.org/medical-devices#InVitroDiagnosticDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/medical-devices#InVitroDiagnosticDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/medical-devices#Device> .
+<http://www.example.org/medical-devices#InVitroDiagnosticDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "A diagnostic device regulated under the European IVDR framework." .
+<http://www.example.org/medical-devices#InVitroDiagnosticDevice> <http://www.w3.org/2000/01/rdf-schema#label> "In Vitro Diagnostic Device" .
+# 
+# http://www.example.org/medical-devices#Incident
+<http://www.example.org/medical-devices#Incident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/medical-devices#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid4 .
+_:genid4 <http://www.w3.org/2002/07/owl#onClass> <http://www.example.org/medical-devices#Device> .
+_:genid4 <http://www.w3.org/2002/07/owl#minQualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid4 <http://www.w3.org/2002/07/owl#onProperty> <http://www.example.org/medical-devices#involvesDevice> .
+_:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.example.org/medical-devices#Incident> <http://www.w3.org/2000/01/rdf-schema#comment> "A reported incident associated with a medical device." .
+<http://www.example.org/medical-devices#Incident> <http://www.w3.org/2000/01/rdf-schema#label> "Incident" .
+# 
+# http://www.example.org/medical-devices#IncidentType
+<http://www.example.org/medical-devices#IncidentType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/medical-devices#IncidentType> <http://www.w3.org/2000/01/rdf-schema#comment> "A controlled category describing the type of incident." .
+<http://www.example.org/medical-devices#IncidentType> <http://www.w3.org/2000/01/rdf-schema#label> "Incident Type" .
+# 
+# http://www.example.org/medical-devices#MDRRiskClass
+<http://www.example.org/medical-devices#MDRRiskClass> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/medical-devices#MDRRiskClass> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/medical-devices#RiskClass> .
+<http://www.example.org/medical-devices#MDRRiskClass> <http://www.w3.org/2000/01/rdf-schema#comment> "A risk class defined under the MDR framework." .
+<http://www.example.org/medical-devices#MDRRiskClass> <http://www.w3.org/2000/01/rdf-schema#label> "MDR Risk Class" .
+# 
+# http://www.example.org/medical-devices#Manufacturer
+<http://www.example.org/medical-devices#Manufacturer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/medical-devices#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#comment> "An organisation responsible for manufacturing a medical device." .
+<http://www.example.org/medical-devices#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#label> "Manufacturer" .
+# 
+# http://www.example.org/medical-devices#MedicalDevice
+<http://www.example.org/medical-devices#MedicalDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/medical-devices#MedicalDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/medical-devices#Device> .
+<http://www.example.org/medical-devices#MedicalDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "A medical device regulated under the European MDR framework." .
+<http://www.example.org/medical-devices#MedicalDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Medical Device" .
+<http://www.example.org/medical-devices#MedicalDevice> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://dbpedia.org/resource/Medical_device> .
+# 
+# http://www.example.org/medical-devices#NonSeriousIncident
+<http://www.example.org/medical-devices#NonSeriousIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/medical-devices#NonSeriousIncident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/medical-devices#Incident> .
+<http://www.example.org/medical-devices#NonSeriousIncident> <http://www.w3.org/2000/01/rdf-schema#comment> "An incident that does not meet the criteria of a serious incident." .
+<http://www.example.org/medical-devices#NonSeriousIncident> <http://www.w3.org/2000/01/rdf-schema#label> "Non Serious Incident" .
+# 
+# http://www.example.org/medical-devices#Recall
+<http://www.example.org/medical-devices#Recall> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/medical-devices#Recall> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/medical-devices#CorrectiveAction> .
+<http://www.example.org/medical-devices#Recall> <http://www.w3.org/2000/01/rdf-schema#comment> "A corrective action involving recall of devices from the market." .
+<http://www.example.org/medical-devices#Recall> <http://www.w3.org/2000/01/rdf-schema#label> "Recall" .
+# 
+# http://www.example.org/medical-devices#RegulatoryFramework
+<http://www.example.org/medical-devices#RegulatoryFramework> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/medical-devices#RegulatoryFramework> <http://www.w3.org/2000/01/rdf-schema#comment> "The applicable European regulatory framework, such as MDR or IVDR." .
+<http://www.example.org/medical-devices#RegulatoryFramework> <http://www.w3.org/2000/01/rdf-schema#label> "Regulatory Framework" .
+<http://www.example.org/medical-devices#RegulatoryFramework> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://dbpedia.org/resource/Medical_device_regulation> .
+# 
+# http://www.example.org/medical-devices#ReusableSurgicalInstrument
+<http://www.example.org/medical-devices#ReusableSurgicalInstrument> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/medical-devices#ReusableSurgicalInstrument> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/medical-devices#MedicalDevice> .
+<http://www.example.org/medical-devices#ReusableSurgicalInstrument> <http://www.w3.org/2000/01/rdf-schema#comment> "A surgical instrument intended to be reused after appropriate reprocessing." .
+<http://www.example.org/medical-devices#ReusableSurgicalInstrument> <http://www.w3.org/2000/01/rdf-schema#label> "Reusable Surgical Instrument" .
+# 
+# http://www.example.org/medical-devices#Risk
+<http://www.example.org/medical-devices#Risk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/medical-devices#Risk> <http://www.w3.org/2000/01/rdf-schema#comment> "An identified risk associated with a device or device type." .
+<http://www.example.org/medical-devices#Risk> <http://www.w3.org/2000/01/rdf-schema#label> "Risk" .
+# 
+# http://www.example.org/medical-devices#RiskCategory
+<http://www.example.org/medical-devices#RiskCategory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/medical-devices#RiskCategory> <http://www.w3.org/2000/01/rdf-schema#comment> "A controlled category describing the category of risk." .
+<http://www.example.org/medical-devices#RiskCategory> <http://www.w3.org/2000/01/rdf-schema#label> "Risk Category" .
+# 
+# http://www.example.org/medical-devices#RiskClass
+<http://www.example.org/medical-devices#RiskClass> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/medical-devices#RiskClass> <http://www.w3.org/2000/01/rdf-schema#comment> "A regulatory risk class assigned to a medical device." .
+<http://www.example.org/medical-devices#RiskClass> <http://www.w3.org/2000/01/rdf-schema#label> "Risk Class" .
+# 
+# http://www.example.org/medical-devices#RiskType
+<http://www.example.org/medical-devices#RiskType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/medical-devices#RiskType> <http://www.w3.org/2000/01/rdf-schema#comment> "A controlled category describing the type of risk." .
+<http://www.example.org/medical-devices#RiskType> <http://www.w3.org/2000/01/rdf-schema#label> "Risk Type" .
+# 
+# http://www.example.org/medical-devices#SafetyAlert
+<http://www.example.org/medical-devices#SafetyAlert> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/medical-devices#SafetyAlert> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/medical-devices#CorrectiveAction> .
+<http://www.example.org/medical-devices#SafetyAlert> <http://www.w3.org/2000/01/rdf-schema#comment> "A corrective action involving a safety communication or field safety notice." .
+<http://www.example.org/medical-devices#SafetyAlert> <http://www.w3.org/2000/01/rdf-schema#label> "Safety Alert" .
+# 
+# http://www.example.org/medical-devices#SeriousIncident
+<http://www.example.org/medical-devices#SeriousIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/medical-devices#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/medical-devices#Incident> .
+<http://www.example.org/medical-devices#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#comment> "An incident with serious consequences for patient or user safety." .
+<http://www.example.org/medical-devices#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#label> "Serious Incident" .
+# 
+# http://www.example.org/medical-devices#TechnicalRisk
+<http://www.example.org/medical-devices#TechnicalRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/medical-devices#TechnicalRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/medical-devices#Risk> .
+<http://www.example.org/medical-devices#TechnicalRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "A risk related to technical malfunction or performance failure." .
+<http://www.example.org/medical-devices#TechnicalRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Technical Risk" .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Individuals
+# #
+# #################################################################
+# 
+# 
+# http://www.example.org/medical-devices#AEMPS
+<http://www.example.org/medical-devices#AEMPS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/medical-devices#AEMPS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/medical-devices#CompetentAuthority> .
+<http://www.example.org/medical-devices#AEMPS> <http://www.w3.org/2000/01/rdf-schema#comment> "Spanish competent authority for medicines and medical devices." .
+<http://www.example.org/medical-devices#AEMPS> <http://www.w3.org/2000/01/rdf-schema#label> "AEMPS" .
+# 
+# http://www.example.org/medical-devices#ActiveImplantType
+<http://www.example.org/medical-devices#ActiveImplantType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/medical-devices#ActiveImplantType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/medical-devices#DeviceType> .
+<http://www.example.org/medical-devices#ActiveImplantType> <http://www.w3.org/2000/01/rdf-schema#comment> "Controlled device type for active implantable devices." .
+<http://www.example.org/medical-devices#ActiveImplantType> <http://www.w3.org/2000/01/rdf-schema#label> "Active Implant" .
+# 
+# http://www.example.org/medical-devices#BfArM
+<http://www.example.org/medical-devices#BfArM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/medical-devices#BfArM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/medical-devices#CompetentAuthority> .
+<http://www.example.org/medical-devices#BfArM> <http://www.w3.org/2000/01/rdf-schema#comment> "German federal institute related to drugs and medical devices." .
+<http://www.example.org/medical-devices#BfArM> <http://www.w3.org/2000/01/rdf-schema#label> "BfArM" .
+# 
+# http://www.example.org/medical-devices#BiologicalRiskCategory
+<http://www.example.org/medical-devices#BiologicalRiskCategory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/medical-devices#BiologicalRiskCategory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/medical-devices#RiskCategory> .
+<http://www.example.org/medical-devices#BiologicalRiskCategory> <http://www.w3.org/2000/01/rdf-schema#comment> "Controlled risk category related to biological risk." .
+<http://www.example.org/medical-devices#BiologicalRiskCategory> <http://www.w3.org/2000/01/rdf-schema#label> "Biological Risk" .
+# 
+# http://www.example.org/medical-devices#ClassA
+<http://www.example.org/medical-devices#ClassA> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/medical-devices#ClassA> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/medical-devices#IVDRRiskClass> .
+<http://www.example.org/medical-devices#ClassA> <http://www.w3.org/2000/01/rdf-schema#comment> "IVDR risk class A." .
+<http://www.example.org/medical-devices#ClassA> <http://www.w3.org/2000/01/rdf-schema#label> "Class A" .
+# 
+# http://www.example.org/medical-devices#ClassB
+<http://www.example.org/medical-devices#ClassB> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/medical-devices#ClassB> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/medical-devices#IVDRRiskClass> .
+<http://www.example.org/medical-devices#ClassB> <http://www.w3.org/2000/01/rdf-schema#comment> "IVDR risk class B." .
+<http://www.example.org/medical-devices#ClassB> <http://www.w3.org/2000/01/rdf-schema#label> "Class B" .
+# 
+# http://www.example.org/medical-devices#ClassC
+<http://www.example.org/medical-devices#ClassC> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/medical-devices#ClassC> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/medical-devices#IVDRRiskClass> .
+<http://www.example.org/medical-devices#ClassC> <http://www.w3.org/2000/01/rdf-schema#comment> "IVDR risk class C." .
+<http://www.example.org/medical-devices#ClassC> <http://www.w3.org/2000/01/rdf-schema#label> "Class C" .
+# 
+# http://www.example.org/medical-devices#ClassD
+<http://www.example.org/medical-devices#ClassD> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/medical-devices#ClassD> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/medical-devices#IVDRRiskClass> .
+<http://www.example.org/medical-devices#ClassD> <http://www.w3.org/2000/01/rdf-schema#comment> "IVDR risk class D." .
+<http://www.example.org/medical-devices#ClassD> <http://www.w3.org/2000/01/rdf-schema#label> "Class D" .
+# 
+# http://www.example.org/medical-devices#ClassI
+<http://www.example.org/medical-devices#ClassI> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/medical-devices#ClassI> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/medical-devices#MDRRiskClass> .
+<http://www.example.org/medical-devices#ClassI> <http://www.w3.org/2000/01/rdf-schema#comment> "MDR risk class I." .
+<http://www.example.org/medical-devices#ClassI> <http://www.w3.org/2000/01/rdf-schema#label> "Class I" .
+# 
+# http://www.example.org/medical-devices#ClassIII
+<http://www.example.org/medical-devices#ClassIII> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/medical-devices#ClassIII> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/medical-devices#MDRRiskClass> .
+<http://www.example.org/medical-devices#ClassIII> <http://www.w3.org/2000/01/rdf-schema#comment> "MDR risk class III." .
+<http://www.example.org/medical-devices#ClassIII> <http://www.w3.org/2000/01/rdf-schema#label> "Class III" .
+# 
+# http://www.example.org/medical-devices#ClassIIa
+<http://www.example.org/medical-devices#ClassIIa> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/medical-devices#ClassIIa> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/medical-devices#MDRRiskClass> .
+<http://www.example.org/medical-devices#ClassIIa> <http://www.w3.org/2000/01/rdf-schema#comment> "MDR risk class IIa." .
+<http://www.example.org/medical-devices#ClassIIa> <http://www.w3.org/2000/01/rdf-schema#label> "Class IIa" .
+# 
+# http://www.example.org/medical-devices#ClassIIb
+<http://www.example.org/medical-devices#ClassIIb> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/medical-devices#ClassIIb> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/medical-devices#MDRRiskClass> .
+<http://www.example.org/medical-devices#ClassIIb> <http://www.w3.org/2000/01/rdf-schema#comment> "MDR risk class IIb." .
+<http://www.example.org/medical-devices#ClassIIb> <http://www.w3.org/2000/01/rdf-schema#label> "Class IIb" .
+# 
+# http://www.example.org/medical-devices#ClosedStatus
+<http://www.example.org/medical-devices#ClosedStatus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/medical-devices#ClosedStatus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/medical-devices#ActionStatus> .
+<http://www.example.org/medical-devices#ClosedStatus> <http://www.w3.org/2000/01/rdf-schema#comment> "Corrective action status closed." .
+<http://www.example.org/medical-devices#ClosedStatus> <http://www.w3.org/2000/01/rdf-schema#label> "Closed" .
+# 
+# http://www.example.org/medical-devices#CorrectiveAction_FSCA001
+<http://www.example.org/medical-devices#CorrectiveAction_FSCA001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/medical-devices#CorrectiveAction_FSCA001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/medical-devices#SafetyAlert> .
+<http://www.example.org/medical-devices#CorrectiveAction_FSCA001> <http://www.example.org/medical-devices#affectsCountry> <http://www.example.org/medical-devices#Germany> .
+<http://www.example.org/medical-devices#CorrectiveAction_FSCA001> <http://www.example.org/medical-devices#affectsCountry> <http://www.example.org/medical-devices#Spain> .
+<http://www.example.org/medical-devices#CorrectiveAction_FSCA001> <http://www.example.org/medical-devices#hasActionStatus> <http://www.example.org/medical-devices#OpenStatus> .
+<http://www.example.org/medical-devices#CorrectiveAction_FSCA001> <http://www.example.org/medical-devices#hasActionType> <http://www.example.org/medical-devices#SafetyAlertActionType> .
+<http://www.example.org/medical-devices#CorrectiveAction_FSCA001> <http://www.example.org/medical-devices#isCorrectiveActionFor> <http://www.example.org/medical-devices#Incident_INC001> .
+<http://www.example.org/medical-devices#CorrectiveAction_FSCA001> <http://www.example.org/medical-devices#hasActionDate> "2026-03-15"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://www.example.org/medical-devices#CorrectiveAction_FSCA001> <http://www.example.org/medical-devices#hasClosureDate> "2026-04-15"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://www.example.org/medical-devices#CorrectiveAction_FSCA001> <http://www.example.org/medical-devices#hasCountriesAffectedText> "Spain; Germany" .
+<http://www.example.org/medical-devices#CorrectiveAction_FSCA001> <http://www.example.org/medical-devices#hasDevicesAffected> "1200"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.example.org/medical-devices#CorrectiveAction_FSCA001> <http://www.example.org/medical-devices#hasEudamedFscaRef> "EUDAMED-FSCA-001" .
+<http://www.example.org/medical-devices#CorrectiveAction_FSCA001> <http://www.example.org/medical-devices#hasFscaDescription> "Software update and field safety notice issued." .
+<http://www.example.org/medical-devices#CorrectiveAction_FSCA001> <http://www.example.org/medical-devices#hasFscaId> "FSCA001" .
+<http://www.example.org/medical-devices#CorrectiveAction_FSCA001> <http://www.example.org/medical-devices#hasScope> "European market" .
+<http://www.example.org/medical-devices#CorrectiveAction_FSCA001> <http://www.w3.org/2000/01/rdf-schema#comment> "Example field safety corrective action loaded from acciones_correctivas.csv." .
+<http://www.example.org/medical-devices#CorrectiveAction_FSCA001> <http://www.w3.org/2000/01/rdf-schema#label> "FSCA001" .
+# 
+# http://www.example.org/medical-devices#Device_DEV001
+<http://www.example.org/medical-devices#Device_DEV001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/medical-devices#Device_DEV001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/medical-devices#MedicalDevice> .
+<http://www.example.org/medical-devices#Device_DEV001> <http://www.example.org/medical-devices#hasDeviceType> <http://www.example.org/medical-devices#ActiveImplantType> .
+<http://www.example.org/medical-devices#Device_DEV001> <http://www.example.org/medical-devices#hasManufacturer> <http://www.example.org/medical-devices#Manufacturer_MAN001> .
+<http://www.example.org/medical-devices#Device_DEV001> <http://www.example.org/medical-devices#hasRegulatoryFramework> <http://www.example.org/medical-devices#MDR> .
+<http://www.example.org/medical-devices#Device_DEV001> <http://www.example.org/medical-devices#hasRiskClass> <http://www.example.org/medical-devices#ClassIII> .
+<http://www.example.org/medical-devices#Device_DEV001> <http://www.example.org/medical-devices#hasDeviceId> "DEV001" .
+<http://www.example.org/medical-devices#Device_DEV001> <http://www.example.org/medical-devices#hasDeviceName> "Cardio Active Implant" .
+<http://www.example.org/medical-devices#Device_DEV001> <http://www.example.org/medical-devices#hasIntendedPurpose> "Active implantable cardiac monitoring device." .
+<http://www.example.org/medical-devices#Device_DEV001> <http://www.example.org/medical-devices#hasUdiDi> "UDI-DI-DEV001" .
+<http://www.example.org/medical-devices#Device_DEV001> <http://www.example.org/medical-devices#isActive> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.example.org/medical-devices#Device_DEV001> <http://www.example.org/medical-devices#isImplantable> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.example.org/medical-devices#Device_DEV001> <http://www.example.org/medical-devices#isIvd> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.example.org/medical-devices#Device_DEV001> <http://www.example.org/medical-devices#isReusable> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.example.org/medical-devices#Device_DEV001> <http://www.w3.org/2000/01/rdf-schema#comment> "Example high-risk active implantable medical device loaded from dispositivos.csv." .
+<http://www.example.org/medical-devices#Device_DEV001> <http://www.w3.org/2000/01/rdf-schema#label> "Cardio Active Implant" .
+# 
+# http://www.example.org/medical-devices#DiagnosticDeviceType
+<http://www.example.org/medical-devices#DiagnosticDeviceType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/medical-devices#DiagnosticDeviceType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/medical-devices#DeviceType> .
+<http://www.example.org/medical-devices#DiagnosticDeviceType> <http://www.w3.org/2000/01/rdf-schema#comment> "Controlled device type for diagnostic devices." .
+<http://www.example.org/medical-devices#DiagnosticDeviceType> <http://www.w3.org/2000/01/rdf-schema#label> "Diagnostic Device" .
+# 
+# http://www.example.org/medical-devices#Germany
+<http://www.example.org/medical-devices#Germany> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/medical-devices#Germany> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/medical-devices#Country> .
+<http://www.example.org/medical-devices#Germany> <http://www.w3.org/2000/01/rdf-schema#comment> "Country Germany." .
+<http://www.example.org/medical-devices#Germany> <http://www.w3.org/2000/01/rdf-schema#label> "Germany" .
+<http://www.example.org/medical-devices#Germany> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://dbpedia.org/resource/Germany> .
+# 
+# http://www.example.org/medical-devices#IVDR
+<http://www.example.org/medical-devices#IVDR> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/medical-devices#IVDR> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/medical-devices#RegulatoryFramework> .
+<http://www.example.org/medical-devices#IVDR> <http://www.w3.org/2000/01/rdf-schema#comment> "In Vitro Diagnostic Medical Devices Regulation EU 2017/746." .
+<http://www.example.org/medical-devices#IVDR> <http://www.w3.org/2000/01/rdf-schema#label> "IVDR" .
+# 
+# http://www.example.org/medical-devices#ImplantableDeviceType
+<http://www.example.org/medical-devices#ImplantableDeviceType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/medical-devices#ImplantableDeviceType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/medical-devices#DeviceType> .
+<http://www.example.org/medical-devices#ImplantableDeviceType> <http://www.w3.org/2000/01/rdf-schema#comment> "Controlled device type for implantable devices." .
+<http://www.example.org/medical-devices#ImplantableDeviceType> <http://www.w3.org/2000/01/rdf-schema#label> "Implantable Device" .
+# 
+# http://www.example.org/medical-devices#Incident_INC001
+<http://www.example.org/medical-devices#Incident_INC001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/medical-devices#Incident_INC001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/medical-devices#SeriousIncident> .
+<http://www.example.org/medical-devices#Incident_INC001> <http://www.example.org/medical-devices#hasAssociatedRisk> <http://www.example.org/medical-devices#Risk_RISK001> .
+<http://www.example.org/medical-devices#Incident_INC001> <http://www.example.org/medical-devices#involvesDevice> <http://www.example.org/medical-devices#Device_DEV001> .
+<http://www.example.org/medical-devices#Incident_INC001> <http://www.example.org/medical-devices#reportedInCountry> <http://www.example.org/medical-devices#Spain> .
+<http://www.example.org/medical-devices#Incident_INC001> <http://www.example.org/medical-devices#hasCorrectiveActionTaken> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.example.org/medical-devices#Incident_INC001> <http://www.example.org/medical-devices#hasDetectionDate> "2026-03-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://www.example.org/medical-devices#Incident_INC001> <http://www.example.org/medical-devices#hasEudamedIncidentRef> "EUDAMED-INC-001" .
+<http://www.example.org/medical-devices#Incident_INC001> <http://www.example.org/medical-devices#hasEventDate> "2026-03-07"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://www.example.org/medical-devices#Incident_INC001> <http://www.example.org/medical-devices#hasIncidentDescription> "The device stopped transmitting monitoring data." .
+<http://www.example.org/medical-devices#Incident_INC001> <http://www.example.org/medical-devices#hasIncidentId> "INC001" .
+<http://www.example.org/medical-devices#Incident_INC001> <http://www.example.org/medical-devices#hasOutcome> "Patient monitoring failure" .
+<http://www.example.org/medical-devices#Incident_INC001> <http://www.example.org/medical-devices#hasPatientAge> "67"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.example.org/medical-devices#Incident_INC001> <http://www.example.org/medical-devices#hasPatientSex> "Male" .
+<http://www.example.org/medical-devices#Incident_INC001> <http://www.example.org/medical-devices#hasReportDate> "2026-03-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://www.example.org/medical-devices#Incident_INC001> <http://www.w3.org/2000/01/rdf-schema#comment> "Example serious incident loaded from incidentes.csv." .
+<http://www.example.org/medical-devices#Incident_INC001> <http://www.w3.org/2000/01/rdf-schema#label> "Incident INC001" .
+# 
+# http://www.example.org/medical-devices#MDR
+<http://www.example.org/medical-devices#MDR> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/medical-devices#MDR> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/medical-devices#RegulatoryFramework> .
+<http://www.example.org/medical-devices#MDR> <http://www.w3.org/2000/01/rdf-schema#comment> "Medical Device Regulation EU 2017/745." .
+<http://www.example.org/medical-devices#MDR> <http://www.w3.org/2000/01/rdf-schema#label> "MDR" .
+# 
+# http://www.example.org/medical-devices#MalfunctionRiskType
+<http://www.example.org/medical-devices#MalfunctionRiskType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/medical-devices#MalfunctionRiskType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/medical-devices#RiskType> .
+<http://www.example.org/medical-devices#MalfunctionRiskType> <http://www.w3.org/2000/01/rdf-schema#comment> "Controlled risk type related to device malfunction." .
+<http://www.example.org/medical-devices#MalfunctionRiskType> <http://www.w3.org/2000/01/rdf-schema#label> "Malfunction Risk" .
+# 
+# http://www.example.org/medical-devices#Manufacturer_MAN001
+<http://www.example.org/medical-devices#Manufacturer_MAN001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/medical-devices#Manufacturer_MAN001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/medical-devices#Manufacturer> .
+<http://www.example.org/medical-devices#Manufacturer_MAN001> <http://www.example.org/medical-devices#hasCompetentAuthority> <http://www.example.org/medical-devices#AEMPS> .
+<http://www.example.org/medical-devices#Manufacturer_MAN001> <http://www.example.org/medical-devices#hasCountry> <http://www.example.org/medical-devices#Spain> .
+<http://www.example.org/medical-devices#Manufacturer_MAN001> <http://www.example.org/medical-devices#hasAuthorizationNumber> "AUTH-ES-001" .
+<http://www.example.org/medical-devices#Manufacturer_MAN001> <http://www.example.org/medical-devices#hasContactEmail> "contact@medtech-example.eu" .
+<http://www.example.org/medical-devices#Manufacturer_MAN001> <http://www.example.org/medical-devices#hasEudamedSrn> "SRN-ES-MF-000001" .
+<http://www.example.org/medical-devices#Manufacturer_MAN001> <http://www.example.org/medical-devices#hasManufacturerId> "MAN001" .
+<http://www.example.org/medical-devices#Manufacturer_MAN001> <http://www.example.org/medical-devices#hasManufacturerName> "MedTech Europe S.A." .
+<http://www.example.org/medical-devices#Manufacturer_MAN001> <http://www.w3.org/2000/01/rdf-schema#comment> "Example manufacturer loaded from fabricantes.csv." .
+<http://www.example.org/medical-devices#Manufacturer_MAN001> <http://www.w3.org/2000/01/rdf-schema#label> "MedTech Europe S.A." .
+# 
+# http://www.example.org/medical-devices#OpenStatus
+<http://www.example.org/medical-devices#OpenStatus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/medical-devices#OpenStatus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/medical-devices#ActionStatus> .
+<http://www.example.org/medical-devices#OpenStatus> <http://www.w3.org/2000/01/rdf-schema#comment> "Corrective action status open." .
+<http://www.example.org/medical-devices#OpenStatus> <http://www.w3.org/2000/01/rdf-schema#label> "Open" .
+# 
+# http://www.example.org/medical-devices#RecallActionType
+<http://www.example.org/medical-devices#RecallActionType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/medical-devices#RecallActionType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/medical-devices#ActionType> .
+<http://www.example.org/medical-devices#RecallActionType> <http://www.w3.org/2000/01/rdf-schema#comment> "Controlled action type for recalls." .
+<http://www.example.org/medical-devices#RecallActionType> <http://www.w3.org/2000/01/rdf-schema#label> "Recall" .
+# 
+# http://www.example.org/medical-devices#ReusableSurgicalInstrumentType
+<http://www.example.org/medical-devices#ReusableSurgicalInstrumentType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/medical-devices#ReusableSurgicalInstrumentType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/medical-devices#DeviceType> .
+<http://www.example.org/medical-devices#ReusableSurgicalInstrumentType> <http://www.w3.org/2000/01/rdf-schema#comment> "Controlled device type for reusable surgical instruments." .
+<http://www.example.org/medical-devices#ReusableSurgicalInstrumentType> <http://www.w3.org/2000/01/rdf-schema#label> "Reusable Surgical Instrument" .
+# 
+# http://www.example.org/medical-devices#Risk_RISK001
+<http://www.example.org/medical-devices#Risk_RISK001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/medical-devices#Risk_RISK001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/medical-devices#TechnicalRisk> .
+<http://www.example.org/medical-devices#Risk_RISK001> <http://www.example.org/medical-devices#affectsDeviceType> <http://www.example.org/medical-devices#ActiveImplantType> .
+<http://www.example.org/medical-devices#Risk_RISK001> <http://www.example.org/medical-devices#hasRiskCategory> <http://www.example.org/medical-devices#TechnicalRiskCategory> .
+<http://www.example.org/medical-devices#Risk_RISK001> <http://www.example.org/medical-devices#hasRiskType> <http://www.example.org/medical-devices#MalfunctionRiskType> .
+<http://www.example.org/medical-devices#Risk_RISK001> <http://www.example.org/medical-devices#hasImdrfCode> "IMDRF-A01" .
+<http://www.example.org/medical-devices#Risk_RISK001> <http://www.example.org/medical-devices#hasProbability> "Medium" .
+<http://www.example.org/medical-devices#Risk_RISK001> <http://www.example.org/medical-devices#hasRiskDescription> "Potential malfunction affecting device performance." .
+<http://www.example.org/medical-devices#Risk_RISK001> <http://www.example.org/medical-devices#hasRiskId> "RISK001" .
+<http://www.example.org/medical-devices#Risk_RISK001> <http://www.example.org/medical-devices#hasRiskName> "Device malfunction" .
+<http://www.example.org/medical-devices#Risk_RISK001> <http://www.example.org/medical-devices#hasSeverity> "High" .
+<http://www.example.org/medical-devices#Risk_RISK001> <http://www.w3.org/2000/01/rdf-schema#comment> "Example technical risk loaded from riesgos.csv." .
+<http://www.example.org/medical-devices#Risk_RISK001> <http://www.w3.org/2000/01/rdf-schema#label> "Device malfunction" .
+# 
+# http://www.example.org/medical-devices#SafetyAlertActionType
+<http://www.example.org/medical-devices#SafetyAlertActionType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/medical-devices#SafetyAlertActionType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/medical-devices#ActionType> .
+<http://www.example.org/medical-devices#SafetyAlertActionType> <http://www.w3.org/2000/01/rdf-schema#comment> "Controlled action type for safety alerts." .
+<http://www.example.org/medical-devices#SafetyAlertActionType> <http://www.w3.org/2000/01/rdf-schema#label> "Safety Alert" .
+# 
+# http://www.example.org/medical-devices#SeriousIncidentType
+<http://www.example.org/medical-devices#SeriousIncidentType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/medical-devices#SeriousIncidentType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/medical-devices#IncidentType> .
+<http://www.example.org/medical-devices#SeriousIncidentType> <http://www.w3.org/2000/01/rdf-schema#comment> "Controlled incident type for serious incidents." .
+<http://www.example.org/medical-devices#SeriousIncidentType> <http://www.w3.org/2000/01/rdf-schema#label> "Serious Incident" .
+# 
+# http://www.example.org/medical-devices#Spain
+<http://www.example.org/medical-devices#Spain> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/medical-devices#Spain> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/medical-devices#Country> .
+<http://www.example.org/medical-devices#Spain> <http://www.w3.org/2000/01/rdf-schema#comment> "Country Spain." .
+<http://www.example.org/medical-devices#Spain> <http://www.w3.org/2000/01/rdf-schema#label> "Spain" .
+<http://www.example.org/medical-devices#Spain> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://dbpedia.org/resource/Spain> .
+# 
+# http://www.example.org/medical-devices#TechnicalRiskCategory
+<http://www.example.org/medical-devices#TechnicalRiskCategory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/medical-devices#TechnicalRiskCategory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/medical-devices#RiskCategory> .
+<http://www.example.org/medical-devices#TechnicalRiskCategory> <http://www.w3.org/2000/01/rdf-schema#comment> "Controlled risk category related to technical risk." .
+<http://www.example.org/medical-devices#TechnicalRiskCategory> <http://www.w3.org/2000/01/rdf-schema#label> "Technical Risk" .
+# 
+_:genid5 <http://www.w3.org/2003/11/swrl#argument1> <http://www.example.org/medical-devices#a> .
+_:genid5 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.example.org/medical-devices#CorrectiveAction> .
+_:genid6 <http://www.w3.org/2003/11/swrl#argument1> <http://www.example.org/medical-devices#d> .
+_:genid6 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.example.org/medical-devices#DeviceUnderCorrectiveAction> .
+_:genid7 <http://www.w3.org/2003/11/swrl#argument1> <http://www.example.org/medical-devices#i> .
+_:genid7 <http://www.w3.org/2003/11/swrl#argument2> <http://www.example.org/medical-devices#d> .
+_:genid7 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.example.org/medical-devices#involvesDevice> .
+_:genid8 <http://www.w3.org/2003/11/swrl#argument1> <http://www.example.org/medical-devices#a> .
+_:genid8 <http://www.w3.org/2003/11/swrl#argument2> <http://www.example.org/medical-devices#i> .
+_:genid8 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.example.org/medical-devices#isCorrectiveActionFor> .
+_:genid9 <http://www.w3.org/2003/11/swrl#argument1> <http://www.example.org/medical-devices#d> .
+_:genid9 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.example.org/medical-devices#DeviceWithReportedRisk> .
+_:genid10 <http://www.w3.org/2003/11/swrl#argument1> <http://www.example.org/medical-devices#d> .
+_:genid10 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.example.org/medical-devices#Device> .
+_:genid11 <http://www.w3.org/2003/11/swrl#argument1> <http://www.example.org/medical-devices#d> .
+_:genid11 <http://www.w3.org/2003/11/swrl#argument2> <http://www.example.org/medical-devices#ClassIII> .
+_:genid11 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.example.org/medical-devices#hasRiskClass> .
+_:genid12 <http://www.w3.org/2003/11/swrl#argument1> <http://www.example.org/medical-devices#i> .
+_:genid12 <http://www.w3.org/2003/11/swrl#argument2> <http://www.example.org/medical-devices#r> .
+_:genid12 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.example.org/medical-devices#hasAssociatedRisk> .
+_:genid13 <http://www.w3.org/2003/11/swrl#argument1> <http://www.example.org/medical-devices#i> .
+_:genid13 <http://www.w3.org/2003/11/swrl#argument2> <http://www.example.org/medical-devices#d> .
+_:genid13 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.example.org/medical-devices#involvesDevice> .
+_:genid14 <http://www.w3.org/2003/11/swrl#argument1> <http://www.example.org/medical-devices#i> .
+_:genid14 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.example.org/medical-devices#Incident> .
+_:genid15 <http://www.w3.org/2003/11/swrl#argument1> <http://www.example.org/medical-devices#d> .
+_:genid15 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.example.org/medical-devices#HighRiskDevice> .
+# 
+# 
+# #################################################################
+# #
+# #    Annotations
+# #
+# #################################################################
+# 
+# 
+<http://www.example.org/medical-devices#ruleDeviceUnderCorrectiveAction> <http://www.w3.org/2003/11/swrl#body> _:genid16 .
+<http://www.example.org/medical-devices#ruleDeviceUnderCorrectiveAction> <http://www.w3.org/2003/11/swrl#head> _:genid17 .
+# 
+<http://www.example.org/medical-devices#ruleDeviceWithReportedRisk> <http://www.w3.org/2003/11/swrl#body> _:genid18 .
+<http://www.example.org/medical-devices#ruleDeviceWithReportedRisk> <http://www.w3.org/2003/11/swrl#head> _:genid19 .
+# 
+<http://www.example.org/medical-devices#ruleHighRiskDevice> <http://www.w3.org/2003/11/swrl#body> _:genid20 .
+<http://www.example.org/medical-devices#ruleHighRiskDevice> <http://www.w3.org/2003/11/swrl#head> _:genid21 .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Rules
+# #
+# #################################################################
+# 
+# 
+_:genid22 <http://www.w3.org/2000/01/rdf-schema#comment> "If a corrective action is linked to an incident and that incident involves a device, then the device is inferred as DeviceUnderCorrectiveAction." .
+_:genid22 <http://www.w3.org/2000/01/rdf-schema#label> "Rule 3 - Devices linked to corrective actions are under corrective action" .
+_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Imp> .
+_:genid22 <http://www.w3.org/2003/11/swrl#body> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid22 <http://www.w3.org/2003/11/swrl#head> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid23 <http://www.w3.org/2000/01/rdf-schema#comment> "If a device has risk class ClassIII, then it is inferred as a HighRiskDevice." .
+_:genid23 <http://www.w3.org/2000/01/rdf-schema#label> "Rule 1 - Class III devices are high-risk devices" .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Imp> .
+_:genid23 <http://www.w3.org/2003/11/swrl#body> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid23 <http://www.w3.org/2003/11/swrl#head> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid24 <http://www.w3.org/2000/01/rdf-schema#comment> "If an incident involves a device and has an associated risk, then the device is inferred as DeviceWithReportedRisk." .
+_:genid24 <http://www.w3.org/2000/01/rdf-schema#label> "Rule 2 - Devices involved in incidents with risks are devices with reported risk" .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Imp> .
+_:genid24 <http://www.w3.org/2003/11/swrl#body> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid24 <http://www.w3.org/2003/11/swrl#head> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+# Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/

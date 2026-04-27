@@ -1,0 +1,1082 @@
+@prefix : <http://www.example.org/medical-devices#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <http://www.example.org/medical-devices#> .
+
+<http://www.example.org/medical-devices> rdf:type owl:Ontology ;
+                                          rdfs:comment "Ontology for modelling high-risk medical devices, manufacturers, risks, incidents and field safety corrective actions in the European regulatory context." ;
+                                          rdfs:label "European High-Risk Medical Devices Ontology" ;
+                                          rdfs:seeAlso <https://dbpedia.org/resource/European_Union> ,
+                                                       <https://dbpedia.org/resource/Medical_device> ,
+                                                       <https://dbpedia.org/resource/Medical_device_regulation> .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://www.w3.org/2003/11/swrl#argument1
+<http://www.w3.org/2003/11/swrl#argument1> rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2003/11/swrl#argument2
+<http://www.w3.org/2003/11/swrl#argument2> rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2003/11/swrl#body
+<http://www.w3.org/2003/11/swrl#body> rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2003/11/swrl#classPredicate
+<http://www.w3.org/2003/11/swrl#classPredicate> rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2003/11/swrl#head
+<http://www.w3.org/2003/11/swrl#head> rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2003/11/swrl#propertyPredicate
+<http://www.w3.org/2003/11/swrl#propertyPredicate> rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Datatypes
+#################################################################
+
+###  http://www.w3.org/2001/XMLSchema#date
+xsd:date rdf:type rdfs:Datatype .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://www.example.org/medical-devices#affectsCountry
+:affectsCountry rdf:type owl:ObjectProperty ;
+                rdfs:domain :CorrectiveAction ;
+                rdfs:range :Country ;
+                rdfs:comment "Indicates a country affected by a corrective action." ;
+                rdfs:label "affects country" .
+
+
+###  http://www.example.org/medical-devices#affectsDeviceType
+:affectsDeviceType rdf:type owl:ObjectProperty ;
+                   rdfs:domain :Risk ;
+                   rdfs:range :DeviceType ;
+                   rdfs:comment "Indicates the device type affected by a risk." ;
+                   rdfs:label "affects device type" .
+
+
+###  http://www.example.org/medical-devices#hasActionStatus
+:hasActionStatus rdf:type owl:ObjectProperty ;
+                 rdfs:domain :CorrectiveAction ;
+                 rdfs:range :ActionStatus ;
+                 rdfs:comment "Relates a corrective action to its current status." ;
+                 rdfs:label "has action status" .
+
+
+###  http://www.example.org/medical-devices#hasActionType
+:hasActionType rdf:type owl:ObjectProperty ;
+               rdfs:domain :CorrectiveAction ;
+               rdfs:range :ActionType ;
+               rdfs:comment "Relates a corrective action to its action type." ;
+               rdfs:label "has action type" .
+
+
+###  http://www.example.org/medical-devices#hasAssociatedRisk
+:hasAssociatedRisk rdf:type owl:ObjectProperty ;
+                   rdfs:domain :Incident ;
+                   rdfs:range :Risk ;
+                   rdfs:comment "Relates an incident to an associated risk." ;
+                   rdfs:label "has associated risk" .
+
+
+###  http://www.example.org/medical-devices#hasCompetentAuthority
+:hasCompetentAuthority rdf:type owl:ObjectProperty ;
+                       rdfs:domain :Manufacturer ;
+                       rdfs:range :CompetentAuthority ;
+                       rdfs:comment "Relates a manufacturer to a competent authority." ;
+                       rdfs:label "has competent authority" .
+
+
+###  http://www.example.org/medical-devices#hasCountry
+:hasCountry rdf:type owl:ObjectProperty ;
+            rdfs:domain :Manufacturer ;
+            rdfs:range :Country ;
+            rdfs:comment "Relates a manufacturer to its country." ;
+            rdfs:label "has country" .
+
+
+###  http://www.example.org/medical-devices#hasDeviceType
+:hasDeviceType rdf:type owl:ObjectProperty ;
+               rdfs:domain :Device ;
+               rdfs:range :DeviceType ;
+               rdfs:comment "Relates a device to its device type." ;
+               rdfs:label "has device type" .
+
+
+###  http://www.example.org/medical-devices#hasManufacturer
+:hasManufacturer rdf:type owl:ObjectProperty ;
+                 rdfs:domain :Device ;
+                 rdfs:range :Manufacturer ;
+                 rdfs:comment "Relates a device to its manufacturer." ;
+                 rdfs:label "has manufacturer" .
+
+
+###  http://www.example.org/medical-devices#hasRegulatoryFramework
+:hasRegulatoryFramework rdf:type owl:ObjectProperty ;
+                        rdfs:domain :Device ;
+                        rdfs:range :RegulatoryFramework ;
+                        rdfs:comment "Relates a device to its applicable regulatory framework." ;
+                        rdfs:label "has regulatory framework" .
+
+
+###  http://www.example.org/medical-devices#hasRiskCategory
+:hasRiskCategory rdf:type owl:ObjectProperty ;
+                 rdfs:domain :Risk ;
+                 rdfs:range :RiskCategory ;
+                 rdfs:comment "Relates a risk to its category." ;
+                 rdfs:label "has risk category" .
+
+
+###  http://www.example.org/medical-devices#hasRiskClass
+:hasRiskClass rdf:type owl:ObjectProperty ;
+              rdfs:domain :Device ;
+              rdfs:range :RiskClass ;
+              rdfs:comment "Relates a device to its regulatory risk class." ;
+              rdfs:label "has risk class" .
+
+
+###  http://www.example.org/medical-devices#hasRiskType
+:hasRiskType rdf:type owl:ObjectProperty ;
+             rdfs:domain :Risk ;
+             rdfs:range :RiskType ;
+             rdfs:comment "Relates a risk to its risk type." ;
+             rdfs:label "has risk type" .
+
+
+###  http://www.example.org/medical-devices#involvesDevice
+:involvesDevice rdf:type owl:ObjectProperty ;
+                rdfs:domain :Incident ;
+                rdfs:range :Device ;
+                rdfs:comment "Relates an incident to the device involved in it." ;
+                rdfs:label "involves device" .
+
+
+###  http://www.example.org/medical-devices#isCorrectiveActionFor
+:isCorrectiveActionFor rdf:type owl:ObjectProperty ;
+                       rdfs:domain :CorrectiveAction ;
+                       rdfs:range :Incident ;
+                       rdfs:comment "Relates a corrective action to the incident it addresses." ;
+                       rdfs:label "is corrective action for" .
+
+
+###  http://www.example.org/medical-devices#reportedInCountry
+:reportedInCountry rdf:type owl:ObjectProperty ;
+                   rdfs:domain :Incident ;
+                   rdfs:range :Country ;
+                   rdfs:comment "Indicates the country where an incident was reported." ;
+                   rdfs:label "reported in country" .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://www.example.org/medical-devices#hasActionDate
+:hasActionDate rdf:type owl:DatatypeProperty ;
+               rdfs:domain :CorrectiveAction ;
+               rdfs:range xsd:date ;
+               rdfs:comment "Stores the start date of the corrective action." ;
+               rdfs:label "has action date" .
+
+
+###  http://www.example.org/medical-devices#hasAuthorizationNumber
+:hasAuthorizationNumber rdf:type owl:DatatypeProperty ;
+                        rdfs:domain :Manufacturer ;
+                        rdfs:range xsd:string ;
+                        rdfs:comment "Stores the manufacturer authorization number." ;
+                        rdfs:label "has authorization number" .
+
+
+###  http://www.example.org/medical-devices#hasClosureDate
+:hasClosureDate rdf:type owl:DatatypeProperty ;
+                rdfs:domain :CorrectiveAction ;
+                rdfs:range xsd:date ;
+                rdfs:comment "Stores the closure date of the corrective action." ;
+                rdfs:label "has closure date" .
+
+
+###  http://www.example.org/medical-devices#hasContactEmail
+:hasContactEmail rdf:type owl:DatatypeProperty ;
+                 rdfs:domain :Manufacturer ;
+                 rdfs:range xsd:string ;
+                 rdfs:comment "Stores the contact email of the manufacturer." ;
+                 rdfs:label "has contact email" .
+
+
+###  http://www.example.org/medical-devices#hasCorrectiveActionTaken
+:hasCorrectiveActionTaken rdf:type owl:DatatypeProperty ;
+                          rdfs:domain :Incident ;
+                          rdfs:range xsd:boolean ;
+                          rdfs:comment "Indicates whether a corrective action was taken." ;
+                          rdfs:label "has corrective action taken" .
+
+
+###  http://www.example.org/medical-devices#hasCountriesAffectedText
+:hasCountriesAffectedText rdf:type owl:DatatypeProperty ;
+                          rdfs:domain :CorrectiveAction ;
+                          rdfs:range xsd:string ;
+                          rdfs:comment "Stores the countries affected as text when not modelled individually." ;
+                          rdfs:label "has countries affected text" .
+
+
+###  http://www.example.org/medical-devices#hasDetectionDate
+:hasDetectionDate rdf:type owl:DatatypeProperty ;
+                  rdfs:domain :Incident ;
+                  rdfs:range xsd:date ;
+                  rdfs:comment "Stores the detection date of the incident." ;
+                  rdfs:label "has detection date" .
+
+
+###  http://www.example.org/medical-devices#hasDeviceId
+:hasDeviceId rdf:type owl:DatatypeProperty ;
+             rdfs:domain :Device ;
+             rdfs:range xsd:string ;
+             rdfs:comment "Stores the device identifier from the source CSV." ;
+             rdfs:label "has device id" .
+
+
+###  http://www.example.org/medical-devices#hasDeviceName
+:hasDeviceName rdf:type owl:DatatypeProperty ;
+               rdfs:domain :Device ;
+               rdfs:range xsd:string ;
+               rdfs:comment "Stores the device name." ;
+               rdfs:label "has device name" .
+
+
+###  http://www.example.org/medical-devices#hasDevicesAffected
+:hasDevicesAffected rdf:type owl:DatatypeProperty ;
+                    rdfs:domain :CorrectiveAction ;
+                    rdfs:range xsd:integer ;
+                    rdfs:comment "Stores the number of devices affected by the corrective action." ;
+                    rdfs:label "has devices affected" .
+
+
+###  http://www.example.org/medical-devices#hasEudamedFscaRef
+:hasEudamedFscaRef rdf:type owl:DatatypeProperty ;
+                   rdfs:domain :CorrectiveAction ;
+                   rdfs:range xsd:string ;
+                   rdfs:comment "Stores the EUDAMED FSCA reference." ;
+                   rdfs:label "has EUDAMED FSCA reference" .
+
+
+###  http://www.example.org/medical-devices#hasEudamedIncidentRef
+:hasEudamedIncidentRef rdf:type owl:DatatypeProperty ;
+                       rdfs:domain :Incident ;
+                       rdfs:range xsd:string ;
+                       rdfs:comment "Stores the EUDAMED incident reference." ;
+                       rdfs:label "has EUDAMED incident reference" .
+
+
+###  http://www.example.org/medical-devices#hasEudamedSrn
+:hasEudamedSrn rdf:type owl:DatatypeProperty ;
+               rdfs:domain :Manufacturer ;
+               rdfs:range xsd:string ;
+               rdfs:comment "Stores the EUDAMED single registration number." ;
+               rdfs:label "has EUDAMED SRN" .
+
+
+###  http://www.example.org/medical-devices#hasEventDate
+:hasEventDate rdf:type owl:DatatypeProperty ;
+              rdfs:domain :Incident ;
+              rdfs:range xsd:date ;
+              rdfs:comment "Stores the event date of the incident." ;
+              rdfs:label "has event date" .
+
+
+###  http://www.example.org/medical-devices#hasFscaDescription
+:hasFscaDescription rdf:type owl:DatatypeProperty ;
+                    rdfs:domain :CorrectiveAction ;
+                    rdfs:range xsd:string ;
+                    rdfs:comment "Stores the textual description of the corrective action." ;
+                    rdfs:label "has FSCA description" .
+
+
+###  http://www.example.org/medical-devices#hasFscaId
+:hasFscaId rdf:type owl:DatatypeProperty ;
+           rdfs:domain :CorrectiveAction ;
+           rdfs:range xsd:string ;
+           rdfs:comment "Stores the field safety corrective action identifier." ;
+           rdfs:label "has FSCA id" .
+
+
+###  http://www.example.org/medical-devices#hasImdrfCode
+:hasImdrfCode rdf:type owl:DatatypeProperty ;
+              rdfs:domain :Risk ;
+              rdfs:range xsd:string ;
+              rdfs:comment "Stores the IMDRF risk code." ;
+              rdfs:label "has IMDRF code" .
+
+
+###  http://www.example.org/medical-devices#hasIncidentDescription
+:hasIncidentDescription rdf:type owl:DatatypeProperty ;
+                        rdfs:domain :Incident ;
+                        rdfs:range xsd:string ;
+                        rdfs:comment "Stores the textual incident description." ;
+                        rdfs:label "has incident description" .
+
+
+###  http://www.example.org/medical-devices#hasIncidentId
+:hasIncidentId rdf:type owl:DatatypeProperty ;
+               rdfs:domain :Incident ;
+               rdfs:range xsd:string ;
+               rdfs:comment "Stores the incident identifier from the source CSV." ;
+               rdfs:label "has incident id" .
+
+
+###  http://www.example.org/medical-devices#hasIntendedPurpose
+:hasIntendedPurpose rdf:type owl:DatatypeProperty ;
+                    rdfs:domain :Device ;
+                    rdfs:range xsd:string ;
+                    rdfs:comment "Stores the intended purpose of the device." ;
+                    rdfs:label "has intended purpose" .
+
+
+###  http://www.example.org/medical-devices#hasManufacturerId
+:hasManufacturerId rdf:type owl:DatatypeProperty ;
+                   rdfs:domain :Manufacturer ;
+                   rdfs:range xsd:string ;
+                   rdfs:comment "Stores the manufacturer identifier from the source CSV." ;
+                   rdfs:label "has manufacturer id" .
+
+
+###  http://www.example.org/medical-devices#hasManufacturerName
+:hasManufacturerName rdf:type owl:DatatypeProperty ;
+                     rdfs:domain :Manufacturer ;
+                     rdfs:range xsd:string ;
+                     rdfs:comment "Stores the manufacturer name." ;
+                     rdfs:label "has manufacturer name" .
+
+
+###  http://www.example.org/medical-devices#hasOutcome
+:hasOutcome rdf:type owl:DatatypeProperty ;
+            rdfs:domain :Incident ;
+            rdfs:range xsd:string ;
+            rdfs:comment "Stores the outcome of the incident." ;
+            rdfs:label "has outcome" .
+
+
+###  http://www.example.org/medical-devices#hasPatientAge
+:hasPatientAge rdf:type owl:DatatypeProperty ;
+               rdfs:domain :Incident ;
+               rdfs:range xsd:integer ;
+               rdfs:comment "Stores the age of the affected patient, when available." ;
+               rdfs:label "has patient age" .
+
+
+###  http://www.example.org/medical-devices#hasPatientSex
+:hasPatientSex rdf:type owl:DatatypeProperty ;
+               rdfs:domain :Incident ;
+               rdfs:range xsd:string ;
+               rdfs:comment "Stores the sex of the affected patient, when available." ;
+               rdfs:label "has patient sex" .
+
+
+###  http://www.example.org/medical-devices#hasProbability
+:hasProbability rdf:type owl:DatatypeProperty ;
+                rdfs:domain :Risk ;
+                rdfs:range xsd:string ;
+                rdfs:comment "Stores the probability level of the risk." ;
+                rdfs:label "has probability" .
+
+
+###  http://www.example.org/medical-devices#hasReportDate
+:hasReportDate rdf:type owl:DatatypeProperty ;
+               rdfs:domain :Incident ;
+               rdfs:range xsd:date ;
+               rdfs:comment "Stores the report date of the incident." ;
+               rdfs:label "has report date" .
+
+
+###  http://www.example.org/medical-devices#hasRiskDescription
+:hasRiskDescription rdf:type owl:DatatypeProperty ;
+                    rdfs:domain :Risk ;
+                    rdfs:range xsd:string ;
+                    rdfs:comment "Stores a textual description of the risk." ;
+                    rdfs:label "has risk description" .
+
+
+###  http://www.example.org/medical-devices#hasRiskId
+:hasRiskId rdf:type owl:DatatypeProperty ;
+           rdfs:domain :Risk ;
+           rdfs:range xsd:string ;
+           rdfs:comment "Stores the risk identifier from the source CSV." ;
+           rdfs:label "has risk id" .
+
+
+###  http://www.example.org/medical-devices#hasRiskName
+:hasRiskName rdf:type owl:DatatypeProperty ;
+             rdfs:domain :Risk ;
+             rdfs:range xsd:string ;
+             rdfs:comment "Stores the risk name." ;
+             rdfs:label "has risk name" .
+
+
+###  http://www.example.org/medical-devices#hasScope
+:hasScope rdf:type owl:DatatypeProperty ;
+          rdfs:domain :CorrectiveAction ;
+          rdfs:range xsd:string ;
+          rdfs:comment "Stores the scope of the corrective action." ;
+          rdfs:label "has scope" .
+
+
+###  http://www.example.org/medical-devices#hasSeverity
+:hasSeverity rdf:type owl:DatatypeProperty ;
+             rdfs:domain :Risk ;
+             rdfs:range xsd:string ;
+             rdfs:comment "Stores the severity level of the risk." ;
+             rdfs:label "has severity" .
+
+
+###  http://www.example.org/medical-devices#hasUdiDi
+:hasUdiDi rdf:type owl:DatatypeProperty ;
+          rdfs:domain :Device ;
+          rdfs:range xsd:string ;
+          rdfs:comment "Stores the UDI-DI code of the device." ;
+          rdfs:label "has UDI-DI" .
+
+
+###  http://www.example.org/medical-devices#isActive
+:isActive rdf:type owl:DatatypeProperty ;
+          rdfs:domain :Device ;
+          rdfs:range xsd:boolean ;
+          rdfs:comment "Indicates whether the device is active." ;
+          rdfs:label "is active" .
+
+
+###  http://www.example.org/medical-devices#isImplantable
+:isImplantable rdf:type owl:DatatypeProperty ;
+               rdfs:domain :Device ;
+               rdfs:range xsd:boolean ;
+               rdfs:comment "Indicates whether the device is implantable." ;
+               rdfs:label "is implantable" .
+
+
+###  http://www.example.org/medical-devices#isIvd
+:isIvd rdf:type owl:DatatypeProperty ;
+       rdfs:domain :Device ;
+       rdfs:range xsd:boolean ;
+       rdfs:comment "Indicates whether the device is an in vitro diagnostic device." ;
+       rdfs:label "is IVD" .
+
+
+###  http://www.example.org/medical-devices#isReusable
+:isReusable rdf:type owl:DatatypeProperty ;
+            rdfs:domain :Device ;
+            rdfs:range xsd:boolean ;
+            rdfs:comment "Indicates whether the device is reusable." ;
+            rdfs:label "is reusable" .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://www.example.org/medical-devices#ActionStatus
+:ActionStatus rdf:type owl:Class ;
+              rdfs:comment "The current status of a corrective action." ;
+              rdfs:label "Action Status" .
+
+
+###  http://www.example.org/medical-devices#ActionType
+:ActionType rdf:type owl:Class ;
+            rdfs:comment "A controlled category describing the type of corrective action." ;
+            rdfs:label "Action Type" .
+
+
+###  http://www.example.org/medical-devices#ActiveDevice
+:ActiveDevice rdf:type owl:Class ;
+              rdfs:subClassOf :MedicalDevice ;
+              rdfs:comment "A medical device that depends on a source of energy other than the human body or gravity." ;
+              rdfs:label "Active Device" .
+
+
+###  http://www.example.org/medical-devices#BiologicalRisk
+:BiologicalRisk rdf:type owl:Class ;
+                rdfs:subClassOf :Risk ;
+                rdfs:comment "A risk related to biological or biocompatibility issues." ;
+                rdfs:label "Biological Risk" .
+
+
+###  http://www.example.org/medical-devices#ClinicalRisk
+:ClinicalRisk rdf:type owl:Class ;
+              rdfs:subClassOf :Risk ;
+              rdfs:comment "A risk related to clinical outcome or patient safety." ;
+              rdfs:label "Clinical Risk" .
+
+
+###  http://www.example.org/medical-devices#CompetentAuthority
+:CompetentAuthority rdf:type owl:Class ;
+                    rdfs:comment "A national or European competent authority responsible for medical device regulation." ;
+                    rdfs:label "Competent Authority" .
+
+
+###  http://www.example.org/medical-devices#CorrectiveAction
+:CorrectiveAction rdf:type owl:Class ;
+                  rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                    owl:onProperty :isCorrectiveActionFor ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onClass :Incident
+                                  ] ;
+                  rdfs:comment "A field safety corrective action linked to an incident." ;
+                  rdfs:label "Corrective Action" .
+
+
+###  http://www.example.org/medical-devices#Country
+:Country rdf:type owl:Class ;
+         rdfs:comment "A country related to manufacturers, incidents or corrective actions." ;
+         rdfs:label "Country" .
+
+
+###  http://www.example.org/medical-devices#Device
+:Device rdf:type owl:Class ;
+        rdfs:subClassOf [ rdf:type owl:Restriction ;
+                          owl:onProperty :hasManufacturer ;
+                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                          owl:onClass :Manufacturer
+                        ] ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :hasRiskClass ;
+                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                          owl:onClass :RiskClass
+                        ] ;
+        rdfs:comment "A medical device or in vitro diagnostic device registered in the catalogue." ;
+        rdfs:label "Device" .
+
+
+###  http://www.example.org/medical-devices#DeviceType
+:DeviceType rdf:type owl:Class ;
+            rdfs:comment "A controlled category describing the type of a device." ;
+            rdfs:label "Device Type" .
+
+
+###  http://www.example.org/medical-devices#DeviceUnderCorrectiveAction
+:DeviceUnderCorrectiveAction rdf:type owl:Class ;
+                             rdfs:subClassOf :Device ;
+                             rdfs:comment "A device affected by a field safety corrective action." ;
+                             rdfs:label "Device Under Corrective Action" .
+
+
+###  http://www.example.org/medical-devices#DeviceWithReportedRisk
+:DeviceWithReportedRisk rdf:type owl:Class ;
+                        rdfs:subClassOf :Device ;
+                        rdfs:comment "A device associated with at least one reported risk through an incident." ;
+                        rdfs:label "Device With Reported Risk" .
+
+
+###  http://www.example.org/medical-devices#EuropeanUnion
+:EuropeanUnion rdf:type owl:Class ;
+               rdfs:comment "The European Union as regulatory context for medical devices." ;
+               rdfs:label "European Union" ;
+               rdfs:seeAlso <https://dbpedia.org/resource/European_Union> .
+
+
+###  http://www.example.org/medical-devices#HighRiskDevice
+:HighRiskDevice rdf:type owl:Class ;
+                rdfs:subClassOf :Device ;
+                rdfs:comment "A device inferred or classified as high risk according to its regulatory risk class." ;
+                rdfs:label "High Risk Device" .
+
+
+###  http://www.example.org/medical-devices#IVDRRiskClass
+:IVDRRiskClass rdf:type owl:Class ;
+               rdfs:subClassOf :RiskClass ;
+               rdfs:comment "A risk class defined under the IVDR framework." ;
+               rdfs:label "IVDR Risk Class" .
+
+
+###  http://www.example.org/medical-devices#ImplantableDevice
+:ImplantableDevice rdf:type owl:Class ;
+                   rdfs:subClassOf :MedicalDevice ;
+                   rdfs:comment "A medical device intended to be implanted in the human body." ;
+                   rdfs:label "Implantable Device" .
+
+
+###  http://www.example.org/medical-devices#InVitroDiagnosticDevice
+:InVitroDiagnosticDevice rdf:type owl:Class ;
+                         rdfs:subClassOf :Device ;
+                         rdfs:comment "A diagnostic device regulated under the European IVDR framework." ;
+                         rdfs:label "In Vitro Diagnostic Device" .
+
+
+###  http://www.example.org/medical-devices#Incident
+:Incident rdf:type owl:Class ;
+          rdfs:subClassOf [ rdf:type owl:Restriction ;
+                            owl:onProperty :involvesDevice ;
+                            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                            owl:onClass :Device
+                          ] ;
+          rdfs:comment "A reported incident associated with a medical device." ;
+          rdfs:label "Incident" .
+
+
+###  http://www.example.org/medical-devices#IncidentType
+:IncidentType rdf:type owl:Class ;
+              rdfs:comment "A controlled category describing the type of incident." ;
+              rdfs:label "Incident Type" .
+
+
+###  http://www.example.org/medical-devices#MDRRiskClass
+:MDRRiskClass rdf:type owl:Class ;
+              rdfs:subClassOf :RiskClass ;
+              rdfs:comment "A risk class defined under the MDR framework." ;
+              rdfs:label "MDR Risk Class" .
+
+
+###  http://www.example.org/medical-devices#Manufacturer
+:Manufacturer rdf:type owl:Class ;
+              rdfs:comment "An organisation responsible for manufacturing a medical device." ;
+              rdfs:label "Manufacturer" .
+
+
+###  http://www.example.org/medical-devices#MedicalDevice
+:MedicalDevice rdf:type owl:Class ;
+               rdfs:subClassOf :Device ;
+               rdfs:comment "A medical device regulated under the European MDR framework." ;
+               rdfs:label "Medical Device" ;
+               rdfs:seeAlso <https://dbpedia.org/resource/Medical_device> .
+
+
+###  http://www.example.org/medical-devices#NonSeriousIncident
+:NonSeriousIncident rdf:type owl:Class ;
+                    rdfs:subClassOf :Incident ;
+                    rdfs:comment "An incident that does not meet the criteria of a serious incident." ;
+                    rdfs:label "Non Serious Incident" .
+
+
+###  http://www.example.org/medical-devices#Recall
+:Recall rdf:type owl:Class ;
+        rdfs:subClassOf :CorrectiveAction ;
+        rdfs:comment "A corrective action involving recall of devices from the market." ;
+        rdfs:label "Recall" .
+
+
+###  http://www.example.org/medical-devices#RegulatoryFramework
+:RegulatoryFramework rdf:type owl:Class ;
+                     rdfs:comment "The applicable European regulatory framework, such as MDR or IVDR." ;
+                     rdfs:label "Regulatory Framework" ;
+                     rdfs:seeAlso <https://dbpedia.org/resource/Medical_device_regulation> .
+
+
+###  http://www.example.org/medical-devices#ReusableSurgicalInstrument
+:ReusableSurgicalInstrument rdf:type owl:Class ;
+                            rdfs:subClassOf :MedicalDevice ;
+                            rdfs:comment "A surgical instrument intended to be reused after appropriate reprocessing." ;
+                            rdfs:label "Reusable Surgical Instrument" .
+
+
+###  http://www.example.org/medical-devices#Risk
+:Risk rdf:type owl:Class ;
+      rdfs:comment "An identified risk associated with a device or device type." ;
+      rdfs:label "Risk" .
+
+
+###  http://www.example.org/medical-devices#RiskCategory
+:RiskCategory rdf:type owl:Class ;
+              rdfs:comment "A controlled category describing the category of risk." ;
+              rdfs:label "Risk Category" .
+
+
+###  http://www.example.org/medical-devices#RiskClass
+:RiskClass rdf:type owl:Class ;
+           rdfs:comment "A regulatory risk class assigned to a medical device." ;
+           rdfs:label "Risk Class" .
+
+
+###  http://www.example.org/medical-devices#RiskType
+:RiskType rdf:type owl:Class ;
+          rdfs:comment "A controlled category describing the type of risk." ;
+          rdfs:label "Risk Type" .
+
+
+###  http://www.example.org/medical-devices#SafetyAlert
+:SafetyAlert rdf:type owl:Class ;
+             rdfs:subClassOf :CorrectiveAction ;
+             rdfs:comment "A corrective action involving a safety communication or field safety notice." ;
+             rdfs:label "Safety Alert" .
+
+
+###  http://www.example.org/medical-devices#SeriousIncident
+:SeriousIncident rdf:type owl:Class ;
+                 rdfs:subClassOf :Incident ;
+                 rdfs:comment "An incident with serious consequences for patient or user safety." ;
+                 rdfs:label "Serious Incident" .
+
+
+###  http://www.example.org/medical-devices#TechnicalRisk
+:TechnicalRisk rdf:type owl:Class ;
+               rdfs:subClassOf :Risk ;
+               rdfs:comment "A risk related to technical malfunction or performance failure." ;
+               rdfs:label "Technical Risk" .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://www.example.org/medical-devices#AEMPS
+:AEMPS rdf:type owl:NamedIndividual ,
+                :CompetentAuthority ;
+       rdfs:comment "Spanish competent authority for medicines and medical devices." ;
+       rdfs:label "AEMPS" .
+
+
+###  http://www.example.org/medical-devices#ActiveImplantType
+:ActiveImplantType rdf:type owl:NamedIndividual ,
+                            :DeviceType ;
+                   rdfs:comment "Controlled device type for active implantable devices." ;
+                   rdfs:label "Active Implant" .
+
+
+###  http://www.example.org/medical-devices#BfArM
+:BfArM rdf:type owl:NamedIndividual ,
+                :CompetentAuthority ;
+       rdfs:comment "German federal institute related to drugs and medical devices." ;
+       rdfs:label "BfArM" .
+
+
+###  http://www.example.org/medical-devices#BiologicalRiskCategory
+:BiologicalRiskCategory rdf:type owl:NamedIndividual ,
+                                 :RiskCategory ;
+                        rdfs:comment "Controlled risk category related to biological risk." ;
+                        rdfs:label "Biological Risk" .
+
+
+###  http://www.example.org/medical-devices#ClassA
+:ClassA rdf:type owl:NamedIndividual ,
+                 :IVDRRiskClass ;
+        rdfs:comment "IVDR risk class A." ;
+        rdfs:label "Class A" .
+
+
+###  http://www.example.org/medical-devices#ClassB
+:ClassB rdf:type owl:NamedIndividual ,
+                 :IVDRRiskClass ;
+        rdfs:comment "IVDR risk class B." ;
+        rdfs:label "Class B" .
+
+
+###  http://www.example.org/medical-devices#ClassC
+:ClassC rdf:type owl:NamedIndividual ,
+                 :IVDRRiskClass ;
+        rdfs:comment "IVDR risk class C." ;
+        rdfs:label "Class C" .
+
+
+###  http://www.example.org/medical-devices#ClassD
+:ClassD rdf:type owl:NamedIndividual ,
+                 :IVDRRiskClass ;
+        rdfs:comment "IVDR risk class D." ;
+        rdfs:label "Class D" .
+
+
+###  http://www.example.org/medical-devices#ClassI
+:ClassI rdf:type owl:NamedIndividual ,
+                 :MDRRiskClass ;
+        rdfs:comment "MDR risk class I." ;
+        rdfs:label "Class I" .
+
+
+###  http://www.example.org/medical-devices#ClassIII
+:ClassIII rdf:type owl:NamedIndividual ,
+                   :MDRRiskClass ;
+          rdfs:comment "MDR risk class III." ;
+          rdfs:label "Class III" .
+
+
+###  http://www.example.org/medical-devices#ClassIIa
+:ClassIIa rdf:type owl:NamedIndividual ,
+                   :MDRRiskClass ;
+          rdfs:comment "MDR risk class IIa." ;
+          rdfs:label "Class IIa" .
+
+
+###  http://www.example.org/medical-devices#ClassIIb
+:ClassIIb rdf:type owl:NamedIndividual ,
+                   :MDRRiskClass ;
+          rdfs:comment "MDR risk class IIb." ;
+          rdfs:label "Class IIb" .
+
+
+###  http://www.example.org/medical-devices#ClosedStatus
+:ClosedStatus rdf:type owl:NamedIndividual ,
+                       :ActionStatus ;
+              rdfs:comment "Corrective action status closed." ;
+              rdfs:label "Closed" .
+
+
+###  http://www.example.org/medical-devices#CorrectiveAction_FSCA001
+:CorrectiveAction_FSCA001 rdf:type owl:NamedIndividual ,
+                                   :SafetyAlert ;
+                          :affectsCountry :Germany ,
+                                          :Spain ;
+                          :hasActionStatus :OpenStatus ;
+                          :hasActionType :SafetyAlertActionType ;
+                          :isCorrectiveActionFor :Incident_INC001 ;
+                          :hasActionDate "2026-03-15"^^xsd:date ;
+                          :hasClosureDate "2026-04-15"^^xsd:date ;
+                          :hasCountriesAffectedText "Spain; Germany" ;
+                          :hasDevicesAffected 1200 ;
+                          :hasEudamedFscaRef "EUDAMED-FSCA-001" ;
+                          :hasFscaDescription "Software update and field safety notice issued." ;
+                          :hasFscaId "FSCA001" ;
+                          :hasScope "European market" ;
+                          rdfs:comment "Example field safety corrective action loaded from acciones_correctivas.csv." ;
+                          rdfs:label "FSCA001" .
+
+
+###  http://www.example.org/medical-devices#Device_DEV001
+:Device_DEV001 rdf:type owl:NamedIndividual ,
+                        :MedicalDevice ;
+               :hasDeviceType :ActiveImplantType ;
+               :hasManufacturer :Manufacturer_MAN001 ;
+               :hasRegulatoryFramework :MDR ;
+               :hasRiskClass :ClassIII ;
+               :hasDeviceId "DEV001" ;
+               :hasDeviceName "Cardio Active Implant" ;
+               :hasIntendedPurpose "Active implantable cardiac monitoring device." ;
+               :hasUdiDi "UDI-DI-DEV001" ;
+               :isActive "true"^^xsd:boolean ;
+               :isImplantable "true"^^xsd:boolean ;
+               :isIvd "false"^^xsd:boolean ;
+               :isReusable "false"^^xsd:boolean ;
+               rdfs:comment "Example high-risk active implantable medical device loaded from dispositivos.csv." ;
+               rdfs:label "Cardio Active Implant" .
+
+
+###  http://www.example.org/medical-devices#DiagnosticDeviceType
+:DiagnosticDeviceType rdf:type owl:NamedIndividual ,
+                               :DeviceType ;
+                      rdfs:comment "Controlled device type for diagnostic devices." ;
+                      rdfs:label "Diagnostic Device" .
+
+
+###  http://www.example.org/medical-devices#Germany
+:Germany rdf:type owl:NamedIndividual ,
+                  :Country ;
+         rdfs:comment "Country Germany." ;
+         rdfs:label "Germany" ;
+         rdfs:seeAlso <https://dbpedia.org/resource/Germany> .
+
+
+###  http://www.example.org/medical-devices#IVDR
+:IVDR rdf:type owl:NamedIndividual ,
+               :RegulatoryFramework ;
+      rdfs:comment "In Vitro Diagnostic Medical Devices Regulation EU 2017/746." ;
+      rdfs:label "IVDR" .
+
+
+###  http://www.example.org/medical-devices#ImplantableDeviceType
+:ImplantableDeviceType rdf:type owl:NamedIndividual ,
+                                :DeviceType ;
+                       rdfs:comment "Controlled device type for implantable devices." ;
+                       rdfs:label "Implantable Device" .
+
+
+###  http://www.example.org/medical-devices#Incident_INC001
+:Incident_INC001 rdf:type owl:NamedIndividual ,
+                          :SeriousIncident ;
+                 :hasAssociatedRisk :Risk_RISK001 ;
+                 :involvesDevice :Device_DEV001 ;
+                 :reportedInCountry :Spain ;
+                 :hasCorrectiveActionTaken "true"^^xsd:boolean ;
+                 :hasDetectionDate "2026-03-08"^^xsd:date ;
+                 :hasEudamedIncidentRef "EUDAMED-INC-001" ;
+                 :hasEventDate "2026-03-07"^^xsd:date ;
+                 :hasIncidentDescription "The device stopped transmitting monitoring data." ;
+                 :hasIncidentId "INC001" ;
+                 :hasOutcome "Patient monitoring failure" ;
+                 :hasPatientAge 67 ;
+                 :hasPatientSex "Male" ;
+                 :hasReportDate "2026-03-10"^^xsd:date ;
+                 rdfs:comment "Example serious incident loaded from incidentes.csv." ;
+                 rdfs:label "Incident INC001" .
+
+
+###  http://www.example.org/medical-devices#MDR
+:MDR rdf:type owl:NamedIndividual ,
+              :RegulatoryFramework ;
+     rdfs:comment "Medical Device Regulation EU 2017/745." ;
+     rdfs:label "MDR" .
+
+
+###  http://www.example.org/medical-devices#MalfunctionRiskType
+:MalfunctionRiskType rdf:type owl:NamedIndividual ,
+                              :RiskType ;
+                     rdfs:comment "Controlled risk type related to device malfunction." ;
+                     rdfs:label "Malfunction Risk" .
+
+
+###  http://www.example.org/medical-devices#Manufacturer_MAN001
+:Manufacturer_MAN001 rdf:type owl:NamedIndividual ,
+                              :Manufacturer ;
+                     :hasCompetentAuthority :AEMPS ;
+                     :hasCountry :Spain ;
+                     :hasAuthorizationNumber "AUTH-ES-001" ;
+                     :hasContactEmail "contact@medtech-example.eu" ;
+                     :hasEudamedSrn "SRN-ES-MF-000001" ;
+                     :hasManufacturerId "MAN001" ;
+                     :hasManufacturerName "MedTech Europe S.A." ;
+                     rdfs:comment "Example manufacturer loaded from fabricantes.csv." ;
+                     rdfs:label "MedTech Europe S.A." .
+
+
+###  http://www.example.org/medical-devices#OpenStatus
+:OpenStatus rdf:type owl:NamedIndividual ,
+                     :ActionStatus ;
+            rdfs:comment "Corrective action status open." ;
+            rdfs:label "Open" .
+
+
+###  http://www.example.org/medical-devices#RecallActionType
+:RecallActionType rdf:type owl:NamedIndividual ,
+                           :ActionType ;
+                  rdfs:comment "Controlled action type for recalls." ;
+                  rdfs:label "Recall" .
+
+
+###  http://www.example.org/medical-devices#ReusableSurgicalInstrumentType
+:ReusableSurgicalInstrumentType rdf:type owl:NamedIndividual ,
+                                         :DeviceType ;
+                                rdfs:comment "Controlled device type for reusable surgical instruments." ;
+                                rdfs:label "Reusable Surgical Instrument" .
+
+
+###  http://www.example.org/medical-devices#Risk_RISK001
+:Risk_RISK001 rdf:type owl:NamedIndividual ,
+                       :TechnicalRisk ;
+              :affectsDeviceType :ActiveImplantType ;
+              :hasRiskCategory :TechnicalRiskCategory ;
+              :hasRiskType :MalfunctionRiskType ;
+              :hasImdrfCode "IMDRF-A01" ;
+              :hasProbability "Medium" ;
+              :hasRiskDescription "Potential malfunction affecting device performance." ;
+              :hasRiskId "RISK001" ;
+              :hasRiskName "Device malfunction" ;
+              :hasSeverity "High" ;
+              rdfs:comment "Example technical risk loaded from riesgos.csv." ;
+              rdfs:label "Device malfunction" .
+
+
+###  http://www.example.org/medical-devices#SafetyAlertActionType
+:SafetyAlertActionType rdf:type owl:NamedIndividual ,
+                                :ActionType ;
+                       rdfs:comment "Controlled action type for safety alerts." ;
+                       rdfs:label "Safety Alert" .
+
+
+###  http://www.example.org/medical-devices#SeriousIncidentType
+:SeriousIncidentType rdf:type owl:NamedIndividual ,
+                              :IncidentType ;
+                     rdfs:comment "Controlled incident type for serious incidents." ;
+                     rdfs:label "Serious Incident" .
+
+
+###  http://www.example.org/medical-devices#Spain
+:Spain rdf:type owl:NamedIndividual ,
+                :Country ;
+       rdfs:comment "Country Spain." ;
+       rdfs:label "Spain" ;
+       rdfs:seeAlso <https://dbpedia.org/resource/Spain> .
+
+
+###  http://www.example.org/medical-devices#TechnicalRiskCategory
+:TechnicalRiskCategory rdf:type owl:NamedIndividual ,
+                                :RiskCategory ;
+                       rdfs:comment "Controlled risk category related to technical risk." ;
+                       rdfs:label "Technical Risk" .
+
+
+_:genid5 <http://www.w3.org/2003/11/swrl#argument1> :a ;
+         <http://www.w3.org/2003/11/swrl#classPredicate> :CorrectiveAction .
+
+_:genid6 <http://www.w3.org/2003/11/swrl#argument1> :d ;
+          <http://www.w3.org/2003/11/swrl#classPredicate> :DeviceUnderCorrectiveAction .
+
+_:genid7 <http://www.w3.org/2003/11/swrl#argument1> :i ;
+          <http://www.w3.org/2003/11/swrl#argument2> :d ;
+          <http://www.w3.org/2003/11/swrl#propertyPredicate> :involvesDevice .
+
+_:genid8 <http://www.w3.org/2003/11/swrl#argument1> :a ;
+          <http://www.w3.org/2003/11/swrl#argument2> :i ;
+          <http://www.w3.org/2003/11/swrl#propertyPredicate> :isCorrectiveActionFor .
+
+_:genid9 <http://www.w3.org/2003/11/swrl#argument1> :d ;
+          <http://www.w3.org/2003/11/swrl#classPredicate> :DeviceWithReportedRisk .
+
+_:genid10 <http://www.w3.org/2003/11/swrl#argument1> :d ;
+           <http://www.w3.org/2003/11/swrl#classPredicate> :Device .
+
+_:genid11 <http://www.w3.org/2003/11/swrl#argument1> :d ;
+           <http://www.w3.org/2003/11/swrl#argument2> :ClassIII ;
+           <http://www.w3.org/2003/11/swrl#propertyPredicate> :hasRiskClass .
+
+_:genid12 <http://www.w3.org/2003/11/swrl#argument1> :i ;
+           <http://www.w3.org/2003/11/swrl#argument2> :r ;
+           <http://www.w3.org/2003/11/swrl#propertyPredicate> :hasAssociatedRisk .
+
+_:genid13 <http://www.w3.org/2003/11/swrl#argument1> :i ;
+           <http://www.w3.org/2003/11/swrl#argument2> :d ;
+           <http://www.w3.org/2003/11/swrl#propertyPredicate> :involvesDevice .
+
+_:genid14 <http://www.w3.org/2003/11/swrl#argument1> :i ;
+           <http://www.w3.org/2003/11/swrl#classPredicate> :Incident .
+
+_:genid15 <http://www.w3.org/2003/11/swrl#argument1> :d ;
+           <http://www.w3.org/2003/11/swrl#classPredicate> :HighRiskDevice .
+
+#################################################################
+#    Annotations
+#################################################################
+
+:ruleDeviceUnderCorrectiveAction <http://www.w3.org/2003/11/swrl#body> [ ] ;
+<http://www.w3.org/2003/11/swrl#head> [ ] .
+
+
+:ruleDeviceWithReportedRisk <http://www.w3.org/2003/11/swrl#body> [ ] ;
+<http://www.w3.org/2003/11/swrl#head> [ ] .
+
+
+:ruleHighRiskDevice <http://www.w3.org/2003/11/swrl#body> [ ] ;
+<http://www.w3.org/2003/11/swrl#head> [ ] .
+
+
+#################################################################
+#    Rules
+#################################################################
+
+[ rdfs:comment "If a corrective action is linked to an incident and that incident involves a device, then the device is inferred as DeviceUnderCorrectiveAction." ;
+  rdfs:label "Rule 3 - Devices linked to corrective actions are under corrective action" ;
+  rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+  <http://www.w3.org/2003/11/swrl#body> rdf:nil ;
+  <http://www.w3.org/2003/11/swrl#head> rdf:nil
+] .
+
+[ rdfs:comment "If a device has risk class ClassIII, then it is inferred as a HighRiskDevice." ;
+   rdfs:label "Rule 1 - Class III devices are high-risk devices" ;
+   rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> rdf:nil ;
+   <http://www.w3.org/2003/11/swrl#head> rdf:nil
+ ] .
+
+[ rdfs:comment "If an incident involves a device and has an associated risk, then the device is inferred as DeviceWithReportedRisk." ;
+   rdfs:label "Rule 2 - Devices involved in incidents with risks are devices with reported risk" ;
+   rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> rdf:nil ;
+   <http://www.w3.org/2003/11/swrl#head> rdf:nil
+ ] .
+
+###  Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/
